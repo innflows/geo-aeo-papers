@@ -1,0 +1,46 @@
+name: Weekly GEO & AEO Paper Radar
+
+on:
+  schedule:
+    - cron: '17 2 * * 1'  # Every Monday at 02:17 UTC
+  workflow_dispatch:
+    inputs:
+      days:
+        description: 'Lookback window in days'
+        required: false
+        default: '21'
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  discover:
+    name: Scan arXiv for New GEO & AEO Papers
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Query arXiv API and deduplicate against catalog
+        id: scan
+        run: |
+          DAYS="${{ github.event.inputs.days || '21' }}"
+          python3 scripts/discover_new_papers.py --days "$DAYS" --output /tmp/radar.md --json-output /tmp/candidates.json
+          COUNT=$(python3 -c 'import json; print(len(json.load(open("/tmp/candidates.json"))))')
+          echo "count=$COUNT" >> "$GITHUB_OUTPUT"
+          cat /tmp/radar.md
+
+      - name: Create or update Paper Radar tracking issue
+        if: steps.scan.outputs.count != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TITLE="[Paper Radar] Newly Discovered GEO & AEO Preprints Ready for Analysis"
+          EXISTING=$(gh issue list --repo "${{ github.repository }}" --state open --search "\"$TITLE\" in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$EXISTING" ]; then
+            gh issue edit "$EXISTING" --repo "${{ github.repository }}" --body-file /tmp/radar.md
+            echo "Updated existing Paper Radar issue #$EXISTING"
+          else
+            gh issue create --repo "${{ github.repository }}" --title "$TITLE" --body-file /tmp/radar.md
+          fi

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="GEO and AEO Research Papers (2023–2026) — Six-Track Academic Taxonomy and Engineering Synthesis">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0b1e24"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#152033"/>
+      <stop offset="100%" stop-color="#0f1726"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="380" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="378" rx="17" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Header -->
+  <rect x="44" y="28" width="242" height="26" rx="13" fill="#122b38" stroke="#38bdf8" stroke-width="1"/>
+  <text x="165" y="45" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="700" letter-spacing="0.8">GEO &amp; AEO RESEARCH DIGEST · 2023–2026</text>
+
+  <text x="44" y="88" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="800">Generative &amp; Answer Engine Optimization Papers</text>
+  <text x="44" y="114" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5">30+ verified arXiv, KDD, NeurIPS, ICLR, ACL, ICML &amp; WWW studies — canonical links, quantitative findings &amp; engineering analysis</text>
+
+  <!-- Row 1 -->
+  <rect x="44" y="136" width="356" height="104" rx="11" fill="url(#card)" stroke="#233549" stroke-width="1.2"/>
+  <rect x="44" y="136" width="5" height="104" rx="2.5" fill="#2dd4bf"/>
+  <text x="64" y="161" fill="#2dd4bf" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="700">01 · FOUNDATIONS &amp; BENCHMARKS</text>
+  <text x="64" y="184" fill="#f1f5f9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700">Formal GEO, C-SEO &amp; Critical Surveys</text>
+  <text x="64" y="206" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5">KDD '24 GEO-bench · NeurIPS '25 C-SEO Bench ·</text>
+  <text x="64" y="224" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5">SAGEO Arena · Multi-Run Measurement Variance</text>
+
+  <rect x="422" y="136" width="356" height="104" rx="11" fill="url(#card)" stroke="#233549" stroke-width="1.2"/>
+  <rect x="422" y="136" width="5" height="104" rx="2.5" fill="#38bdf8"/>
+  <text x="442" y="161" fill="#38bdf8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="700">02 · AUTOMATED &amp; AGENTIC OPTIMIZATION</text>
+  <text x="442" y="184" fill="#f1f5f9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700">Cooperative Rules &amp; Multi-Agent Rewriting</text>
+  <text x="442" y="206" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5">ICLR '26 AutoGEO · ACL '26 MAGEO · AgenticGEO ·</text>
+  <text x="442" y="224" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5">IF-GEO Multi-Query Fusion · Competitor-Aware GEO</text>
+
+  <rect x="800" y="136" width="356" height="104" rx="11" fill="url(#card)" stroke="#233549" stroke-width="1.2"/>
+  <rect x="800" y="136" width="5" height="104" rx="2.5" fill="#818cf8"/>
+  <text x="820" y="161" fill="#818cf8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="700">03 · STRUCTURE &amp; CITATION MECHANICS</text>
+  <text x="820" y="184" fill="#f1f5f9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700">Document Hierarchy &amp; Attribution Repair</text>
+  <text x="820" y="206" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5">GEO-SFE (+17.3% citation lift) · GEO-16 Audit ·</text>
+  <text x="820" y="224" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5">Contribution vs. Citation Failures · ConflictBank</text>
+
+  <!-- Row 2 -->
+  <rect x="44" y="254" width="356" height="104" rx="11" fill="url(#card)" stroke="#233549" stroke-width="1.2"/>
+  <rect x="44" y="254" width="5" height="104" rx="2.5" fill="#f59e0b"/>
+  <text x="64" y="279" fill="#f59e0b" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="700">04 · EMPIRICAL AUDITS &amp; BRAND BIAS</text>
+  <text x="64" y="302" fill="#f1f5f9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700">Earned Media, Popularity &amp; Traffic Logs</text>
+  <text x="64" y="324" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5">Earned-Media Bias · Popularity Bias Audit ·</text>
+  <text x="64" y="342" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5">ChatGPT Referral Natural Exp · Location Sensitivity</text>
+
+  <rect x="422" y="254" width="356" height="104" rx="11" fill="url(#card)" stroke="#233549" stroke-width="1.2"/>
+  <rect x="422" y="254" width="5" height="104" rx="2.5" fill="#ec4899"/>
+  <text x="442" y="279" fill="#ec4899" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="700">05 · E-COMMERCE &amp; PRODUCT DISCOVERY</text>
+  <text x="442" y="302" fill="#f1f5f9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700">Shopping RAG, Intent &amp; Output Ranking</text>
+  <text x="442" y="324" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5">E-GEO (7k+ shopping queries) · CORE Ranking ·</text>
+  <text x="442" y="342" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5">IntentGEO · GLOBE Structured Memory</text>
+
+  <rect x="800" y="254" width="356" height="104" rx="11" fill="url(#card)" stroke="#233549" stroke-width="1.2"/>
+  <rect x="800" y="254" width="5" height="104" rx="2.5" fill="#f43f5e"/>
+  <text x="820" y="279" fill="#f43f5e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="700">06 · SECURITY, DETECTION &amp; GOVERNANCE</text>
+  <text x="820" y="302" fill="#f1f5f9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700">Black-Hat Resilience, Audits &amp; Policy</text>
+  <text x="820" y="324" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5">WWW '26 SEO-Bench · ICML '26 Governance ·</text>
+  <text x="820" y="342" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5">GEO-Bench · GEO-Flag · GEOHunter in the Wild</text>
+</svg>

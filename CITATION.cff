@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you reference this curated bibliography, taxonomy, or engineering synthesis in academic work or industry reports, please cite this repository."
+type: dataset
+title: "GEO & AEO Research Papers (2023–2026): Curated Academic Bibliography, Taxonomy & Engineering Analysis"
+authors:
+  - name: "Innflows Research"
+    website: "https://www.innflows.com"
+repository-code: "https://github.com/innflows/geo-aeo-papers"
+url: "https://www.innflows.com"
+license: CC0-1.0
+version: "2026.11"
+date-released: "2026-11-26"
+keywords:
+  - generative-engine-optimization
+  - answer-engine-optimization
+  - conversational-seo
+  - geo-papers
+  - ai-search
+  - rag-citation
+  - information-retrieval
+  - llm-seo
