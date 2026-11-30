@@ -1,8 +1,8 @@
 # A Synthesis of Generative & Answer Engine Optimization Research (2023–2026): From In-Context Rewriting to End-to-End Retrieval Games
 
 > **Author**: Innflows Research ([https://www.innflows.com](https://www.innflows.com))  
-> **Literature Window**: November 2023 – November 2026 (**34 core studies** across KDD, NeurIPS, ICLR, ACL, WWW, ICML, ACM CCS, and arXiv)  
-> **Annotated Bibliography & Exports**: [`README.md` (34 Paper Analyses)](./README.md) · [`papers/geo-aeo-papers-2023-2026.csv`](./papers/geo-aeo-papers-2023-2026.csv) · [`SURVEY_CN.md`（中文完整综述）](./SURVEY_CN.md)
+> **Literature Window**: November 2023 – November 2026 (**36 core studies** across KDD, NeurIPS, ICLR, ACL, WWW, ICML, ACM CCS, and arXiv)  
+> **Annotated Bibliography & Exports**: [`README.md` (36 Paper Analyses)](./README.md) · [`papers/geo-aeo-papers-2023-2026.csv`](./papers/geo-aeo-papers-2023-2026.csv) · [`SURVEY_CN.md`（中文完整综述）](./SURVEY_CN.md)
 
 ---
 
@@ -10,7 +10,7 @@
 
 As search-grounded Large Language Models—including ChatGPT Search, Google AI Overviews, Google AI Mode, Gemini, Perplexity, Claude, Grok, DeepSeek, and Qwen—reshape information discovery, traditional ten-blue-link Search Engine Optimization (SEO) is expanding into **Generative Engine Optimization (GEO)** and **Answer Engine Optimization (AEO)**. Since Aggarwal et al. (KDD 2024) formalized GEO, academic output has grown rapidly across information retrieval, natural language processing, e-commerce, and security venues.
 
-Yet practitioner discourse frequently misinterprets early experimental results—treating fixed-context visibility gains (`+40%`) as guarantees of live web discoverability, or conflating factual absorption with explicit clickable citations. This survey synthesizes **34 foundational and recent papers (2023–2026)** into: (1) a **three-generation evolutionary timeline**, (2) a **five-stage stochastic visibility funnel**, (3) an **evidence-backed resolution of six industry debates**, (4) a **side-by-side comparison of 12 open benchmarks and 6 algorithmic families**, and (5) a **scientifically rigorous protocol for multi-engine measurement and causal traffic attribution**.
+Yet practitioner discourse frequently misinterprets early experimental results—treating fixed-context visibility gains (`+40%`) as guarantees of live web discoverability, or conflating factual absorption with explicit clickable citations. This survey synthesizes **36 foundational and recent papers (2023–2026)** into: (1) a **three-generation evolutionary timeline**, (2) a **five-stage stochastic visibility funnel**, (3) an **evidence-backed resolution of six industry debates**, (4) a **side-by-side comparison of 13 open benchmarks and 6 algorithmic families**, and (5) a **scientifically rigorous protocol for multi-engine measurement and causal traffic attribution**.
 
 ---
 
@@ -25,8 +25,8 @@ Yet practitioner discourse frequently misinterprets early experimental results�
 - **Paradigm Shift**: Integrating retrieval into evaluation ([`C-SEO Bench`](https://arxiv.org/abs/2506.11097)) revealed that stylistic C-SEO rewrites often **degrade upstream retrieval ranking** and converge toward a congested zero-sum equilibrium as competitor adoption rises. Observational studies of live engines ([`2509.08919`](https://arxiv.org/abs/2509.08919), [`2509.10762`](https://arxiv.org/abs/2509.10762)) uncovered AI search's **overwhelming preference for third-party Earned Media** alongside semantic HTML, metadata freshness, and `Schema.org` markup.
 
 ### Generation 3 (2026): Surgical Citation Repair, Structural Engineering, Parametric Bias Audits & Ecosystem Governance
-- **Representative Works**: [`IF-GEO`](https://arxiv.org/abs/2601.13938), [`CORE`](https://arxiv.org/abs/2602.03608), [`SAGEO Arena` (KDD 2026)](https://arxiv.org/abs/2602.12187), [`AgentGEO` (NeurIPS 2026)](https://arxiv.org/abs/2603.09296), [`AgenticGEO`](https://arxiv.org/abs/2603.20213), [`SEO-Bench` (WWW 2026)](https://arxiv.org/abs/2603.25500), [`GEO-SFE`](https://arxiv.org/abs/2603.29979), [`Don't Measure Once`](https://arxiv.org/abs/2604.07585), [`MAGEO` (ACL 2026)](https://arxiv.org/abs/2604.19516), [`FeatGEO` (ACL 2026)](https://aclanthology.org/2026.acl-long.929/), [`GEO-Bench Manipulation`](https://arxiv.org/abs/2605.29107), [`ChatGPT Referral Natural Exp`](https://arxiv.org/abs/2606.04362), [`ICML 2026 Position`](https://arxiv.org/abs/2606.12439), [`GEO at Scale (100K+)`](https://arxiv.org/abs/2606.20065), [`Critical Survey (45 Studies)`](https://arxiv.org/abs/2607.14035), [`GEO-Flag`](https://arxiv.org/abs/2608.16824), [`Beyond the Vacuum`](https://arxiv.org/abs/2608.27631), [`Location Audit`](https://arxiv.org/abs/2610.24081), [`IntentGEO`](https://arxiv.org/abs/2611.04225), [`Auditing Brand Bias`](https://arxiv.org/abs/2611.07614), [`GEOHunter`](https://arxiv.org/abs/2611.26564).
-- **Breakthroughs**: Separates content contribution from explicit link citation (`5%` surgical edits yielding `+15–40%` citation gains in [`AgentGEO`](https://arxiv.org/abs/2603.09296)), proves pure structural optimization lifts citations by `+17.3%` ([`GEO-SFE`](https://arxiv.org/abs/2603.29979)), isolates causal ChatGPT referral lift (`1.82×` net of `3.5×` platform growth in [`2606.04362`](https://arxiv.org/abs/2606.04362)), quantifies parametric brand familiarity barriers (`1.4×–2.8×` in [`2611.07614`](https://arxiv.org/abs/2611.07614)), and maps wild GEO prevalence (`16.36%` of 2026-updated pages in [`GEO-Flag`](https://arxiv.org/abs/2608.16824)) and coordinated paid UGC networks ([`GEOHunter`](https://arxiv.org/abs/2611.26564)).
+- **Representative Works**: [`IF-GEO`](https://arxiv.org/abs/2601.13938), [`CORE`](https://arxiv.org/abs/2602.03608), [`SAGEO Arena` (KDD 2026)](https://arxiv.org/abs/2602.12187), [`AgentGEO` (NeurIPS 2026)](https://arxiv.org/abs/2603.09296), [`AgenticGEO`](https://arxiv.org/abs/2603.20213), [`SEO-Bench` (WWW 2026)](https://arxiv.org/abs/2603.25500), [`GEO-SFE`](https://arxiv.org/abs/2603.29979), [`Don't Measure Once`](https://arxiv.org/abs/2604.07585), [`MAGEO` (ACL 2026)](https://arxiv.org/abs/2604.19516), [`FeatGEO` (ACL 2026)](https://aclanthology.org/2026.acl-long.929/), [`GEO-Bench Manipulation`](https://arxiv.org/abs/2605.29107), [`ChatGPT Referral Natural Exp`](https://arxiv.org/abs/2606.04362), [`ICML 2026 Position`](https://arxiv.org/abs/2606.12439), [`GEO at Scale (100K+)`](https://arxiv.org/abs/2606.20065), [`Critical Survey (45 Studies)`](https://arxiv.org/abs/2607.14035), [`GEO-Flag`](https://arxiv.org/abs/2608.16824), [`Beyond the Vacuum`](https://arxiv.org/abs/2608.27631), [`Location Audit`](https://arxiv.org/abs/2610.24081), [`IntentGEO`](https://arxiv.org/abs/2611.04225), [`Auditing Brand Bias`](https://arxiv.org/abs/2611.07614), [`GEOHunter`](https://arxiv.org/abs/2611.26564), [`Ask Again`](https://arxiv.org/abs/2611.30819), [`WildRegistry / DEC`](https://arxiv.org/abs/2611.33627).
+- **Breakthroughs**: Separates content contribution from explicit link citation (`5%` surgical edits yielding `+15–40%` citation gains in [`AgentGEO`](https://arxiv.org/abs/2603.09296)), proves pure structural optimization lifts citations by `+17.3%` ([`GEO-SFE`](https://arxiv.org/abs/2603.29979)), isolates causal ChatGPT referral lift (`1.82×` net of `3.5×` platform growth in [`2606.04362`](https://arxiv.org/abs/2606.04362)), quantifies parametric brand familiarity barriers (`1.4×–2.8×` in [`2611.07614`](https://arxiv.org/abs/2611.07614)), maps wild GEO prevalence (`16.36%` of 2026-updated pages in [`GEO-Flag`](https://arxiv.org/abs/2608.16824)) and coordinated paid UGC networks ([`GEOHunter`](https://arxiv.org/abs/2611.26564)), quantifies `32%` rank-1 answer-list flips across `60,000` live responses ([`Ask Again`](https://arxiv.org/abs/2611.30819)), and introduces `DEC` (`+2.01` Welfare Gain) for multi-agent profile competition ([`WildRegistry`](https://arxiv.org/abs/2611.33627)).
 
 ---
 
@@ -63,7 +63,7 @@ flowchart LR
 
 ---
 
-## 4. Side-by-Side Comparison of 12 Academic GEO Benchmarks
+## 4. Side-by-Side Comparison of 13 Academic GEO Benchmarks
 
 | Benchmark | Venue & Year | Scale & Corpus | Pipeline Coverage | Key Evaluation Metric |
 | :--- | :--- | :--- | :--- | :--- |
@@ -79,12 +79,13 @@ flowchart LR
 | **`GEO-Bench (Manip.)`** | [arXiv 2026](https://arxiv.org/abs/2605.29107) | 5 datasets × black-box, gradient & white-hat | Ranker robustness & stealth | Effectiveness (`NRG`) vs. perplexity/keyword stealth |
 | **`GEOFlagBench`** | [arXiv 2026](https://arxiv.org/abs/2608.16824) | `3,200` pairs + `10,095` live Google/Gemini URLs | **Live search GEO prevalence audit** | Detector `F1` (`0.944`) & citation URL verification |
 | **`IntentGEO`** | [arXiv 2026](https://arxiv.org/abs/2611.04225) | 4 domains × `10` buyer intent stages | Intent-aware recommendation | Cross-intent rank gain & prompt-drift robustness |
+| **`WildRegistry`** | [arXiv 2026](https://arxiv.org/abs/2611.33627) | `9,771` real search requests × `100` ClueWeb22-B sites | **Agentic profile selection + RAG** | `W-nDCG@5`, provider exposure & Welfare Gain (`+2.01`) |
 
 ---
 
 ## 5. Five Rules for Scientifically Valid GEO Measurement
 
-1. **Measure Distributions, Never Single Snapshots**: Aggregate visibility across repeated runs and query paraphrases ([`2604.07585`](https://arxiv.org/abs/2604.07585)).
+1. **Measure Distributions & Rank-1 Uncertainty, Never Single Snapshots**: Aggregate presence and rank-1 frequency separately across repeated runs and query paraphrases—since `8` runs catch close leaders only ~`50%` of the time ([`2604.07585`](https://arxiv.org/abs/2604.07585), [`2611.30819`](https://arxiv.org/abs/2611.30819)).
 2. **Control Both Location Channels**: Pin both application-declared city (used by ChatGPT) and egress network IP country (used by Gemini, [`2610.24081`](https://arxiv.org/abs/2610.24081)).
 3. **Stratify Unbranded vs. Branded Prompts**: Evaluate parametric familiarity barriers separately from first-party spec verification ([`2611.07614`](https://arxiv.org/abs/2611.07614), [`2408.12076`](https://arxiv.org/abs/2408.12076)).
 4. **Track Mention Share, Cited URLs & Sentiment Separately**: Because sentiment flips `6.7×` faster than mentions ([`2606.20065`](https://arxiv.org/abs/2606.20065)) and contributions often lack links ([`2603.09296`](https://arxiv.org/abs/2603.09296)), inspect full archived responses and cited URLs.
@@ -92,4 +93,4 @@ flowchart LR
 
 ---
 
-*For paper-by-paper authors, canonical arXiv/ACL links, PDFs, and engineering critiques across all 34 studies, continue to [**`README.md` (Full Annotated Bibliography)**](./README.md).*
+*For paper-by-paper authors, canonical arXiv/ACL links, PDFs, and engineering critiques across all 36 studies, continue to [**`README.md` (Full Annotated Bibliography)**](./README.md).*

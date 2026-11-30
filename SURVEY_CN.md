@@ -1,8 +1,8 @@
 # 生成式引擎优化（GEO）与答案引擎优化（AEO）学术研究综述（2023–2026）：从静态上下文改写到全链路检索博弈
 
 > **作者**：Innflows Research（[https://www.innflows.com](https://www.innflows.com)）  
-> **文献时间窗**：2023 年 11 月 — 2026 年 11 月（覆盖 KDD、NeurIPS、ICLR、ACL、WWW、ICML、ACM CCS 等顶会及 arXiv 共 **34 篇核心文献**）  
-> **配套逐篇解析与原文库**：[`README_CN.md`（34 篇逐篇解读与直链）](./README_CN.md) · [`papers/geo-aeo-papers-2023-2026.csv`](./papers/geo-aeo-papers-2023-2026.csv) · [`SURVEY.md` (English Survey)](./SURVEY.md)
+> **文献时间窗**：2023 年 11 月 — 2026 年 11 月（覆盖 KDD、NeurIPS、ICLR、ACL、WWW、ICML、ACM CCS 等顶会及 arXiv 共 **36 篇核心文献**）  
+> **配套逐篇解析与原文库**：[`README_CN.md`（36 篇逐篇解读与直链）](./README_CN.md) · [`papers/geo-aeo-papers-2023-2026.csv`](./papers/geo-aeo-papers-2023-2026.csv) · [`SURVEY.md` (English Survey)](./SURVEY.md)
 
 ---
 
@@ -10,13 +10,13 @@
 
 随着 ChatGPT Search、Google AI Overviews / AI Mode、Gemini、Perplexity、Claude 及豆包、DeepSeek、通义千问等检索增强型（RAG）答案引擎成为主流信息入口，信息分发范式正从传统的“关键词检索 + 十条蓝链排序（SERP）”转向“多查询扇出召回 + 多源证据合成 + 选择性外链归因”。自 Aggarwal 等人（KDD 2024）提出 **生成式引擎优化（Generative Engine Optimization, GEO）** 以来，学术界在短短三年内涌现出数十项实证、算法与安全研究。
 
-然而，业界实践中普遍存在对早期研究的片面解读——例如将静态上下文内的 `+40%` 曝光增益误读为全网自然流量保证，或混淆“模型吸收网页内容”与“模型给出显式外链引用”。本文系统梳理 2023–2026 年最具代表性的 **34 篇学术论文**，归纳出 **三年三代研究范式跃迁**，构建 **五阶段随机可见度漏斗模型**，对账 **六大核心争议与跨论文实证共识**，横向对比 **12 个主流评测基准与 6 类优化算法家族**，并提炼出经因果实验验证的工程落地与科学测量准则。
+然而，业界实践中普遍存在对早期研究的片面解读——例如将静态上下文内的 `+40%` 曝光增益误读为全网自然流量保证，或混淆“模型吸收网页内容”与“模型给出显式外链引用”。本文系统梳理 2023–2026 年最具代表性的 **36 篇学术论文**，归纳出 **三年三代研究范式跃迁**，构建 **五阶段随机可见度漏斗模型**，对账 **六大核心争议与跨论文实证共识**，横向对比 **13 个主流评测基准与 6 类优化算法家族**，并提炼出经因果实验验证的工程落地与科学测量准则。
 
 ---
 
 ## 一、三年三代：GEO / AEO 学术研究的演进脉络（2023–2026）
 
-纵观 34 篇核心文献，GEO 研究并非线性堆叠，而是经历了两次深刻的“自我纠偏”，形成了清晰的**三代演进轨迹**：
+纵观 36 篇核心文献，GEO 研究并非线性堆叠，而是经历了两次深刻的“自我纠偏”，形成了清晰的**三代演进轨迹**：
 
 ### 1. 第一代（2023.11 – 2024）：静态上下文改写与对抗脆弱性初探
 - **代表文献**：[`GEO` (KDD 2024)](https://arxiv.org/abs/2311.09735)、[`Manipulating LLMs / STS` (Harvard 2024)](https://arxiv.org/abs/2404.07981)、[`Preference Manipulation Attacks` (ETH Zurich 2024)](https://arxiv.org/abs/2406.18382)、[`ConflictBank` (2024)](https://arxiv.org/abs/2408.12076)、[`GASLITE` (ACM CCS 2025)](https://arxiv.org/abs/2412.20953)。
@@ -30,11 +30,11 @@
   2. **转向真实线上引擎观测**：多伦多大学与 `GEO-16` 走出离线合成数据，对 ChatGPT、Perplexity、Gemini、Google AI Overviews 开展真实网页审计，首次量化了 **AI 搜索对第三方权威媒体（Earned Media）的压倒性偏爱** 以及元数据新鲜度、语义 HTML、结构化数据对真实引用的强预测力。
 
 ### 3. 第三代（2026）：手术式归因修复、结构工程、参数偏置审计与生态治理
-- **代表文献**：[`IF-GEO`](https://arxiv.org/abs/2601.13938)、[`CORE`](https://arxiv.org/abs/2602.03608)、[`SAGEO Arena` (KDD 2026)](https://arxiv.org/abs/2602.12187)、[`AgentGEO` (NeurIPS 2026)](https://arxiv.org/abs/2603.09296)、[`AgenticGEO`](https://arxiv.org/abs/2603.20213)、[`SEO-Bench` (WWW 2026)](https://arxiv.org/abs/2603.25500)、[`GEO-SFE`](https://arxiv.org/abs/2603.29979)、[`Don't Measure Once`](https://arxiv.org/abs/2604.07585)、[`MAGEO` (ACL 2026)](https://arxiv.org/abs/2604.19516)、[`GEO-Bench Manipulation`](https://arxiv.org/abs/2605.29107)、[`ChatGPT Referral Natural Exp`](https://arxiv.org/abs/2606.04362)、[`ICML 2026 Position`](https://arxiv.org/abs/2606.12439)、[`GEO at Scale (100K+)`](https://arxiv.org/abs/2606.20065)、[`Critical Survey (45 Studies)`](https://arxiv.org/abs/2607.14035)、[`GEO-Flag`](https://arxiv.org/abs/2608.16824)、[`Beyond the Vacuum`](https://arxiv.org/abs/2608.27631)、[`Location Audit`](https://arxiv.org/abs/2610.24081)、[`IntentGEO`](https://arxiv.org/abs/2611.04225)、[`Auditing Brand Bias`](https://arxiv.org/abs/2611.07614)、[`GEOHunter`](https://arxiv.org/abs/2611.26564)。
+- **代表文献**：[`IF-GEO`](https://arxiv.org/abs/2601.13938)、[`CORE`](https://arxiv.org/abs/2602.03608)、[`SAGEO Arena` (KDD 2026)](https://arxiv.org/abs/2602.12187)、[`AgentGEO` (NeurIPS 2026)](https://arxiv.org/abs/2603.09296)、[`AgenticGEO`](https://arxiv.org/abs/2603.20213)、[`SEO-Bench` (WWW 2026)](https://arxiv.org/abs/2603.25500)、[`GEO-SFE`](https://arxiv.org/abs/2603.29979)、[`Don't Measure Once`](https://arxiv.org/abs/2604.07585)、[`MAGEO` (ACL 2026)](https://arxiv.org/abs/2604.19516)、[`GEO-Bench Manipulation`](https://arxiv.org/abs/2605.29107)、[`ChatGPT Referral Natural Exp`](https://arxiv.org/abs/2606.04362)、[`ICML 2026 Position`](https://arxiv.org/abs/2606.12439)、[`GEO at Scale (100K+)`](https://arxiv.org/abs/2606.20065)、[`Critical Survey (45 Studies)`](https://arxiv.org/abs/2607.14035)、[`GEO-Flag`](https://arxiv.org/abs/2608.16824)、[`Beyond the Vacuum`](https://arxiv.org/abs/2608.27631)、[`Location Audit`](https://arxiv.org/abs/2610.24081)、[`IntentGEO`](https://arxiv.org/abs/2611.04225)、[`Auditing Brand Bias`](https://arxiv.org/abs/2611.07614)、[`GEOHunter`](https://arxiv.org/abs/2611.26564)、[`Ask Again`](https://arxiv.org/abs/2611.30819)、[`WildRegistry / DEC`](https://arxiv.org/abs/2611.33627)。
 - **核心突破**：
   - **精细化干预**：从“通篇重写 25%”转向“诊断引用失败病灶后精准微调 `5%`”（`AgentGEO`）及“不改语义纯靠三层 HTML 结构提升 `+17.3%` 引用”（`GEO-SFE`、`FeatGEO`）；
   - **因果与偏差量化**：用服务端日志同域对照组剥离出 `1.82×` 真实引流净增效（`2606.04362`），测出头部品牌 `1.4×–2.8×` 参数化记忆壁垒（`2611.07614`）及地域通道分化（`2610.24081`）；
-  - **攻防与治理**：证实传统黑帽 `99.78%` 在检索关失效（`WWW 2026`），2026 年更新网页中 `16.36%` 已呈现 GEO 特征（`GEO-Flag`），并首次揭露 `46.6 万` 篇野生付费 UGC 软文矩阵对中美 9 大引擎的渗透与治理挑战（`GEOHunter`）。
+  - **攻防与治理**：证实传统黑帽 `99.78%` 在检索关失效（`WWW 2026`），2026 年更新网页中 `16.36%` 已呈现 GEO 特征（`GEO-Flag`），首次揭露 `46.6 万` 篇野生付费 UGC 软文矩阵对中美 9 大引擎的渗透与治理挑战（`GEOHunter`），在 `60,000` 次实测响应中测出 `32%` 首位推荐翻转率（`Ask Again`），并提出面向 Agentic Web 竞争的 `DEC` 机制（`+2.01` 福利净增益，`WildRegistry`）。
 
 ---
 
@@ -62,7 +62,7 @@ flowchart LR
 
 ## 三、六大核心争议与跨论文实证共识对账
 
-将 34 篇论文交叉比对，可以清晰终结当前行业内最常见的六大争论：
+将 36 篇论文交叉比对，可以清晰终结当前行业内最常见的六大争论：
 
 ### 争论 1：传统 SEO 已经过时了吗？直接按 LLM 喜好重写全文就行？
 - **学术界结论：明确否定。**
@@ -100,7 +100,7 @@ flowchart LR
 
 ---
 
-## 四、12 大主流学术评测基准（Benchmarks）横向对比
+## 四、13 大主流学术评测基准（Benchmarks）横向对比
 
 供研究人员选型复现的基准参数速查表：
 
@@ -118,6 +118,7 @@ flowchart LR
 | **`GEO-Bench (Manip.)`** | [arXiv 2026](https://arxiv.org/abs/2605.29107) | 5 数据集 × 黑盒/白盒梯度/10 种白帽策略 | 重排与生成安全对比 | 提权有效性（`NRG`）vs. 隐蔽性（困惑度比、违禁词） |
 | **`GEOFlagBench`** | [arXiv 2026](https://arxiv.org/abs/2608.16824) | `3,200` 标注样本 + `10,095` 线上 Google/Gemini 页 | **线上真实召回检测审计** | GEO 改写检测 `F1`（`0.944`）与引用真伪核验 |
 | **`IntentGEO`** | [arXiv 2026](https://arxiv.org/abs/2611.04225) | 4 领域 × `10` 种细分用户决策意图状态 | 多意图推荐与线上助手 | 跨意图引用排位增益与提示词漂移诊断 |
+| **`WildRegistry`** | [arXiv 2026](https://arxiv.org/abs/2611.33627) | `9,771` 真实搜索请求 × `100` 个 ClueWeb22-B 站点 | **Agent 画像选站 + RAG 全链路** | `W-nDCG@5`、曝光份额与社会福利净增益（`+2.01`） |
 
 ---
 
@@ -136,9 +137,9 @@ flowchart LR
 
 ## 六、科学测量与实验归因五项铁律
 
-基于 [`Don't Measure Once`](https://arxiv.org/abs/2604.07585)、[`Location Audit`](https://arxiv.org/abs/2610.24081)、[`GEO at Scale`](https://arxiv.org/abs/2606.20065)、[`Glasp Natural Experiment`](https://arxiv.org/abs/2606.04362) 与 [`Critical Survey`](https://arxiv.org/abs/2607.14035)，任何严谨的企业 GEO 监测体系必须遵循以下五条准则：
+基于 [`Don't Measure Once`](https://arxiv.org/abs/2604.07585)、[`Ask Again`](https://arxiv.org/abs/2611.30819)、[`Location Audit`](https://arxiv.org/abs/2610.24081)、[`GEO at Scale`](https://arxiv.org/abs/2606.20065)、[`Glasp Natural Experiment`](https://arxiv.org/abs/2606.04362) 与 [`Critical Survey`](https://arxiv.org/abs/2607.14035)，任何严谨的企业 GEO 监测体系必须遵循以下五条准则：
 
-1. **用“多轮概率分布”替代“单次快照”**：同一提示词必须按周期跨时间窗与同义提问变体重复采样，单独追踪提及率均值、置信区间与引用 URL 稳定性。
+1. **用“多轮概率分布”替代“单次快照”**：同一提示词必须按周期跨时间窗与同义提问变体重复采样，将「出现率」与「首位占领率（Rank-1）」拆开并附带置信区间——面对胶着竞品时 `8` 轮采样仅约 `50%` 概率能检出真正领先者（[`2611.30819`](https://arxiv.org/abs/2611.30819)）。
 2. **双通道锁定地域上下文**：监测 ChatGPT 时必须显式固定应用层声明城市，监测 Gemini / Google AI Overviews 时必须固定真实目标国网络出口 IP（[`2610.24081`](https://arxiv.org/abs/2610.24081)）。
 3. **严格切分「无品牌品类题」与「品牌点名题」**：无品牌词检验的是能否跨过预训练参数偏置与第三方目录共现门槛（[`2611.07614`](https://arxiv.org/abs/2611.07614)），品牌词检验的是官网 SSR 参数表与最新定价是否压过旧记忆（[`2408.12076`](https://arxiv.org/abs/2408.12076)）。
 4. **将「提及率」、「引用 URL 归属」与「情感波动」解耦监控**：由于情感极性翻转频率是提及率的 `6.7 倍`（[`2606.20065`](https://arxiv.org/abs/2606.20065)），且大量提及来自第三方横评而非官网，必须按回答归档具体被引用 URL。
@@ -161,4 +162,4 @@ flowchart LR
 
 ---
 
-*欲查阅全部 34 篇论文的逐篇作者、发表会议、原文/PDF 链接与单篇详细拆解，请继续阅读 👉 [**《GEO & AEO 34 篇论文逐篇深度解读目录》（`README_CN.md`）**](./README_CN.md)。*
+*欲查阅全部 36 篇论文的逐篇作者、发表会议、原文/PDF 链接与单篇详细拆解，请继续阅读 👉 [**《GEO & AEO 36 篇论文逐篇深度解读目录》（`README_CN.md`）**](./README_CN.md)。*

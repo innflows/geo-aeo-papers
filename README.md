@@ -1,16 +1,16 @@
 # GEO & AEO Research Papers (2023–2026): Annotated Bibliography & Engineering Analysis
 
-[![Validate Paper Catalog & Links](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml/badge.svg)](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml) [![Papers Indexed](https://img.shields.io/badge/Papers_Analyzed-34_(2023--2026)-0ea5e9.svg)](./papers/geo-aeo-papers-2023-2026.csv) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](./LICENSE)
+[![Validate Paper Catalog & Links](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml/badge.svg)](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml) [![Papers Indexed](https://img.shields.io/badge/Papers_Analyzed-36_(2023--2026)-0ea5e9.svg)](./papers/geo-aeo-papers-2023-2026.csv) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](./LICENSE)
 
 <p align="center">
   <img src="./assets/research-taxonomy-banner.svg" alt="GEO and AEO Research Papers (2023–2026) — Six-Track Academic Taxonomy" width="100%">
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="./README_CN.md"><strong>简体中文（逐篇深度解读）</strong></a> · <a href="./SURVEY.md"><strong>Literature Survey (EN)</strong></a> · <a href="./SURVEY_CN.md"><strong>体系化综述（中文）</strong></a> · <a href="./papers/geo-aeo-papers-2023-2026.csv">CSV Catalog (34)</a> · <a href="./papers/references.bib">BibTeX</a> · <a href="https://github.com/innflows/awesome-geo-aeo">Awesome GEO &amp; AEO</a>
+  <strong>English</strong> · <a href="./README_CN.md"><strong>简体中文（逐篇深度解读）</strong></a> · <a href="./SURVEY.md"><strong>Literature Survey (EN)</strong></a> · <a href="./SURVEY_CN.md"><strong>体系化综述（中文）</strong></a> · <a href="./papers/geo-aeo-papers-2023-2026.csv">CSV Catalog (36)</a> · <a href="./papers/references.bib">BibTeX</a> · <a href="https://github.com/innflows/awesome-geo-aeo">Awesome GEO &amp; AEO</a>
 </p>
 
-> A structured, critically annotated reading list and **full literature survey ([EN](./SURVEY.md) / [中文综述](./SURVEY_CN.md))** of **34 peer-reviewed conference papers and arXiv preprints (2023–2026)** on **Generative Engine Optimization (GEO)**, **Answer Engine Optimization (AEO)**, and **Conversational SEO (C-SEO)**—spanning **KDD 2024, ACM CCS 2025, NeurIPS 2025, ICLR 2026, WWW 2026, ACL 2026, ICML 2026, KDD 2026, and NeurIPS 2026**. Every entry links directly to the primary source and pairs quantitative findings with practical engineering critiques.
+> A structured, critically annotated reading list and **full literature survey ([EN](./SURVEY.md) / [中文综述](./SURVEY_CN.md))** of **36 peer-reviewed conference papers and arXiv preprints (2023–2026)** on **Generative Engine Optimization (GEO)**, **Answer Engine Optimization (AEO)**, and **Conversational SEO (C-SEO)**—spanning **KDD 2024, ACM CCS 2025, NeurIPS 2025, ICLR 2026, WWW 2026, ACL 2026, ICML 2026, KDD 2026, and NeurIPS 2026**. Every entry links directly to the primary source and pairs quantitative findings with practical engineering critiques.
 
 ---
 
@@ -18,8 +18,8 @@
 
 1. [Executive Synthesis: 7 Cross-Paper Findings Practitioners Often Miss](#1-executive-synthesis-7-cross-paper-findings-practitioners-often-miss)
 2. [Recommended Reading Paths](#2-recommended-reading-paths)
-3. [Track 01 — Foundational Frameworks, End-to-End Benchmarks & Critical Surveys (5 Papers)](#track-01--foundational-frameworks-end-to-end-benchmarks--critical-surveys)
-4. [Track 02 — Automated, Cooperative & Multi-Agent GEO Systems (7 Papers)](#track-02--automated-cooperative--multi-agent-geo-systems)
+3. [Track 01 — Foundational Frameworks, End-to-End Benchmarks & Critical Surveys (6 Papers)](#track-01--foundational-frameworks-end-to-end-benchmarks--critical-surveys)
+4. [Track 02 — Automated, Cooperative & Multi-Agent GEO Systems (8 Papers)](#track-02--automated-cooperative--multi-agent-geo-systems)
 5. [Track 03 — Content Structure, Citation Diagnostics & Knowledge Conflicts (5 Papers)](#track-03--content-structure-citation-diagnostics--knowledge-conflicts)
 6. [Track 04 — Empirical Audits: Earned Media, Brand Bias, Location & Referral Logs (5 Papers)](#track-04--empirical-audits-earned-media-brand-bias-location--referral-logs)
 7. [Track 05 — E-Commerce, Product Discovery & Conversational Ranking (4 Papers)](#track-05--e-commerce-product-discovery--conversational-ranking)
@@ -99,6 +99,15 @@ Reading the 2023–2026 literature as a connected system exposes major caveats b
   - **Key Findings**: Unlike deterministic classic SERPs, single-query AI search checks suffer severe variance; visibility must be modeled as a **probability distribution across repeated runs and query phrasings**.
   - **Engineering Critique**: Explains why serious GEO monitoring platforms track multi-prompt topic clusters across scheduled recurring runs rather than relying on one-off manual screenshots.
 
+### 1.6 Ask Again: Answer-List Instability in Generative Engines
+- **Venue & Date**: **arXiv Preprint** (`2026-11`)
+- **Authors**: Björn Busch-Geertsema, David Antony Selby, Sebastian Vollmer *(RPTU / DFKI)*
+- **Links**: [arXiv:2611.30819](https://arxiv.org/abs/2611.30819) · [PDF](https://arxiv.org/pdf/2611.30819)
+- **Analysis**:
+  - **Setup**: Collects **`60,000` responses** across **ChatGPT, Gemini, and Perplexity** in **Germany and the United States** (`200` curated prompts from `GEO-Bench` and `WildChat` × `50` repetitions per cell), quantifying answer-list stability via **Jaccard overlap, Rank-Biased Overlap (RBO), and rank-one agreement**.
+  - **Key Findings**: Identical prompts flip their **rank-1 entity `32%` of the time** (`74%` of cells vary at least once; even identical item sets disagree on rank-1 in 7 of 10 prompts with identical-set pairs). Crucially, **`8` repeated runs**—the budget suggested in prior monitoring work ([`2604.07585`](#15-dont-measure-once-measuring-visibility-in-ai-search-geo))—detect a clear leader (`>=40pp` gap) nearly `100%` of the time, but identify a **close leader (`<=10pp` gap) only ~`50%` of the time** (and `60%–65%` even after `25` runs). Cross-engine RBO penalties average `0.18` and more than double for open-ended vs. determinate prompts (`0.230` vs. `0.095`).
+  - **Engineering Critique**: Establishes **rank-one frequency** and **answer-list RBO** as separate measurement targets with explicit uncertainty bounds—proving single-digit sampling budgets underpower competitive "best X" head-to-head monitoring.
+
 ---
 
 ## Track 02 — Automated, Cooperative & Multi-Agent GEO Systems
@@ -165,6 +174,15 @@ Reading the 2023–2026 literature as a connected system exposes major caveats b
   - **Setup**: Uses **Bayesian Optimization of Combinatorial Structures (`BOCS`)** on `geo-bench_comp` where competing documents in the same retrieval pool are also optimized.
   - **Key Findings**: Optimal rewriting combinations shift when category peers adopt GEO; combinatorial strategy selection beats single-heuristic and isolated agentic baselines under competitive pressure.
   - **Engineering Critique**: Explains why competitor benchmarking is essential—what wins citations in an unoptimized vertical stops being sufficient once 5 competitors publish structured comparison pages.
+
+### 2.8 Welfare-Enhancing Mechanism Design for Agent Ecosystems (`WildRegistry` / `DEC`)
+- **Venue & Date**: **arXiv Preprint** (`2026-11`)
+- **Authors**: Zitian Guo, Chen Xu, Beibei Li, Chenyan Xiong *(Carnegie Mellon University)*
+- **Links**: [arXiv:2611.33627](https://arxiv.org/abs/2611.33627) · [PDF](https://arxiv.org/pdf/2611.33627) · [Code (`ztguo715/WildRegistry_DEC`)](https://github.com/ztguo715/WildRegistry_DEC)
+- **Analysis**:
+  - **Setup**: Extends GEO to the **Agentic Web**, where user agents select among competing content agents via submitted profiles *before* retrieving documents. Introduces **`WildRegistry`**, replaying **`9,771` real `DeepResearchGym` search-API requests** (`3,726` sessions) across **`100` `ClueWeb22-B` websites (`18.43M` documents)** in a 60-day dynamic game.
+  - **Key Findings**: Uncoordinated `Profile Adaptation` increases provider exposure (`16.27 -> 22.07`) at the cost of user website-selection quality (`W-nDCG@5` drops `52.61 -> 51.01`), settling at a harmful rewriting equilibrium. The proposed platform-side **Delivery-Evidence Credit (`DEC`)** mechanism—recomputing future selection opportunities using verified document-delivery outcomes—restores selection quality while preserving most provider exposure gains, achieving **`+2.01` Welfare Gain** over active days `21–60`.
+  - **Engineering Critique**: Previews the next battleground beyond page-level GEO: **upstream agent-profile and tool-registry optimization**, where platforms will increasingly gate exposure on verified downstream delivery evidence rather than self-declared descriptions.
 
 ---
 
@@ -374,7 +392,7 @@ Reading the 2023–2026 literature as a connected system exposes major caveats b
 
 ## 9. Companion Open Empirical Benchmarks (`Innflows Research`)
 
-Alongside the 34 academic papers above, **Innflows Research** maintains open `CC0-1.0` CSV datasets measuring live production behavior across commercial answer engines and B2B SaaS domains (hosted in [`innflows/awesome-geo-aeo/benchmarks`](https://github.com/innflows/awesome-geo-aeo/tree/main/benchmarks)):
+Alongside the 36 academic papers above, **Innflows Research** maintains open `CC0-1.0` CSV datasets measuring live production behavior across commercial answer engines and B2B SaaS domains (hosted in [`innflows/awesome-geo-aeo/benchmarks`](https://github.com/innflows/awesome-geo-aeo/tree/main/benchmarks)):
 
 1. **[How ChatGPT and Gemini Actually Search the Web: Analyzing 36,000+ Native Fan-Out Queries](https://www.innflows.com/blog/seo/how-chatgpt-and-gemini-search-the-web-36k-query-study)** *(Nov 2026)* — Quantifies provider-level query budgets (`3.68` vs. `2.32` searches/answer), the **`44.5%` vs. `0.0%` `site:` operator asymmetry** (`62.8%` targeting official brand sites), Gemini's `59.7%` `best/top/vs` roundup reliance, and incumbent pre-selection (`~70%` vs. `~39%` median).
 2. **[State of B2B SaaS AI Search Readiness: Auditing 100 Public Websites](https://www.innflows.com/blog/seo/state-of-b2b-saas-ai-search-readiness-100-website-study)** *(Nov 2026)* — Stratified audit of `100` B2B SaaS root domains (`72%` valid `/llms.txt`, `7%` silent CDN/WAF `HTTP 403/429` blocks on non-JS HTTP agents, and `76.3%` missing `SoftwareApplication` JSON-LD). Reproducible locally via [`npx @innflows/ai-readiness-audit`](https://github.com/innflows/website-ai-readiness-audit).
