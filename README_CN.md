@@ -1,35 +1,35 @@
 # GEO & AEO 学术论文全景整理与深度解读（2023–2026）
 
-[![Validate Paper Catalog & Links](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml/badge.svg)](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml) [![Papers Indexed](https://img.shields.io/badge/已收录解析论文-36篇_(2023--2026)-0ea5e9.svg)](./papers/geo-aeo-papers-2023-2026.csv) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](./LICENSE)
+[![Validate Paper Catalog & Links](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml/badge.svg)](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml) [![Papers Indexed](https://img.shields.io/badge/已收录解析论文-39篇_(2023--2026)-0ea5e9.svg)](./papers/geo-aeo-papers-2023-2026.csv) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](./LICENSE)
 
 <p align="center">
   <img src="./assets/research-taxonomy-banner.svg" alt="GEO 与 AEO 学术论文六大研究方向全景图 (2023–2026)" width="100%">
 </p>
 
 <p align="center">
-  <a href="./README.md">English Edition</a> · <strong>简体中文（逐篇解读）</strong> · <a href="./SURVEY_CN.md"><strong>📚 36 篇论文体系化综述（必读）</strong></a> · <a href="./SURVEY.md">English Survey</a> · <a href="./papers/geo-aeo-papers-2023-2026.csv">CSV 文献总表 (36篇)</a> · <a href="./papers/references.bib">BibTeX</a> · <a href="https://github.com/innflows/awesome-geo-aeo">Awesome GEO &amp; AEO 主仓</a>
+  <a href="./README.md">English Edition</a> · <strong>简体中文（逐篇解读）</strong> · <a href="./SURVEY_CN.md"><strong>📚 39 篇论文体系化综述（必读）</strong></a> · <a href="./SURVEY.md">English Survey</a> · <a href="./papers/geo-aeo-papers-2023-2026.csv">CSV 文献总表 (39篇)</a> · <a href="./papers/references.bib">BibTeX</a> · <a href="https://github.com/innflows/awesome-geo-aeo">Awesome GEO &amp; AEO 主仓</a>
 </p>
 
-> 本仓库系统整理并深度拆解 **2023–2026 年全球关于生成式引擎优化（GEO）、答案引擎优化（AEO）与对话式搜索优化（C-SEO）的 36 篇代表性学术论文**（覆盖 **KDD 2024、ACM CCS 2025、NeurIPS 2025、ICLR 2026、WWW 2026、ACL 2026、ICML 2026、KDD 2026、NeurIPS 2026** 等顶会录用论文及最新 arXiv 预印本），并配套撰写独立长篇 [**《GEO & AEO 学术研究综述（2023–2026）：从静态上下文改写到全链路检索博弈》**](./SURVEY_CN.md)。每篇均附 **官方原文地址、PDF 直链、核心定量数据与工程批判解读**，同时内置 **每周自动追踪 arXiv 新论文雷达脚本与工作流**。
+> 本仓库系统整理并深度拆解 **2023–2026 年全球关于生成式引擎优化（GEO）、答案引擎优化（AEO）与对话式搜索优化（C-SEO）的 39 篇代表性学术论文**（覆盖 **KDD 2024、ACM CCS 2025、NeurIPS 2025、ICLR 2026、WWW 2026、ACL 2026、ICML 2026、KDD 2026、NeurIPS 2026** 等顶会录用论文及最新 arXiv 预印本），并配套撰写独立长篇 [**《GEO & AEO 学术研究综述（2023–2026）：从静态上下文改写到全链路检索博弈》**](./SURVEY_CN.md)。每篇均附 **官方原文地址、PDF 直链、核心定量数据与工程批判解读**，同时内置 **每周自动追踪 arXiv 新论文雷达脚本与工作流**。
 
 ---
 
 ## 目录
 
-1. [全景导读：读完 36 篇论文才能看清的 7 条反常识定论](#一全景导读读完-36-篇论文才能看清的-7-条反常识定论)
+1. [全景导读：读完 39 篇论文才能看清的 7 条反常识定论](#一全景导读读完-39-篇论文才能看清的-7-条反常识定论)
 2. [按角色推荐阅读路线图](#二按角色推荐阅读路线图)
-3. [方向一：基础范式、全链路基准与批判性综述（6 篇）](#方向一基础范式全链路基准与批判性综述5-篇)
+3. [方向一：基础范式、全链路基准与批判性综述（7 篇）](#方向一基础范式全链路基准与批判性综述5-篇)
 4. [方向二：自动化、协同规则与多智能体（Multi-Agent）GEO 系统（8 篇）](#方向二自动化协同规则与多智能体multi-agentgeo-系统7-篇)
 5. [方向三：文档结构工程、引用失败诊断与知识冲突（5 篇）](#方向三文档结构工程引用失败诊断与知识冲突5-篇)
-6. [方向四：大规模生态实证——第三方媒体偏好、品牌马太效应、地域与归因（5 篇）](#方向四大规模生态实证第三方媒体偏好品牌马太效应地域与归因5-篇)
+6. [方向四：大规模生态实证——第三方媒体偏好、品牌马太效应、地域与归因（6 篇）](#方向四大规模生态实证第三方媒体偏好品牌马太效应地域与归因5-篇)
 7. [方向五：电商导购、多意图匹配与生成式推荐排序（4 篇）](#方向五电商导购多意图匹配与生成式推荐排序4-篇)
-8. [方向六：黑帽抗性、对抗攻击、GEO 痕迹检测与治理风险（8 篇）](#方向六黑帽抗性对抗攻击geo-痕迹检测与治理风险8-篇)
+8. [方向六：黑帽抗性、对抗攻击、GEO 痕迹检测与治理风险（9 篇）](#方向六黑帽抗性对抗攻击geo-痕迹检测与治理风险8-篇)
 9. [配套开源实证基准报告（`Innflows Research`）](#九配套开源实证基准报告innflows-research)
 10. [贡献指南与学术引用](#十贡献指南与学术引用)
 
 ---
 
-## 一、全景导读：读完 36 篇论文才能看清的 7 条反常识定论
+## 一、全景导读：读完 39 篇论文才能看清的 7 条反常识定论
 
 市面上大量营销号只反复引用 2023 年普林斯顿初代论文那句“GEO 最高提升 `40%` 可见度”，却忽略了 2025–2026 年顶会研究揭示的关键前提与反转结论：
 
@@ -61,7 +61,7 @@
 
 ---
 
-## 方向一：基础范式、全链路基准与批判性综述（6 篇）
+## 方向一：基础范式、全链路基准与批判性综述（7 篇）
 
 ### 1.1 GEO: Generative Engine Optimization
 - **发表会议与时间**：**ACM KDD 2024**（2023-11 预印本 / 2024-08 正式发表）
@@ -112,6 +112,15 @@
   - **大规模稳定性实测**：在美德两地横跨 **ChatGPT、Gemini 与 Perplexity** 采集 **`60,000` 次真实响应**（`200` 条来自 `GEO-Bench` 与 `WildChat` 的提示词 × 每组 `50` 次重复），采用 Jaccard、Rank-Biased Overlap（RBO）与首位一致率量化回答列表的运行波动。
   - **关键量化结论**：同一提示词连续提问时，**首位推荐实体（Rank-1）有 `32%` 的概率发生翻转**（`74%` 的测试单元至少翻转一次，即便返回完全相同的候选集合，也有七成出现过不同“第一名”）。更重要的是，针对前人建议的 **`8` 轮采样预算**（[`2604.07585`](#15-dont-measure-once-measuring-visibility-in-ai-search-geo)），仅在绝对领先（差值 `>=40pp`）时接近 `100%` 检出，面对胶着竞争者（差值 `<=10pp`）时 **仅约 `50%` 能选出真正领先者**（即使测满 `25` 轮也仅升至 `60%–65%`）；跨引擎 RBO 差异均值达 `0.18`（开放式提问达 `0.230`，为确定性提问 `0.095` 的两倍以上）。
   - **工程启示**：监测系统必须把 **“出现率”** 与 **“首位占领率（Rank-1）”** 拆开并附带置信区间，在竞品胶着品类下单靠 7–8 次探测极易误判胜负。
+
+### 1.7 Measuring AI Search Visibility for AEO and GEO: What Citation Metrics Measure
+- **发表类型与时间**：**arXiv 预印本**（2026-11 最新）
+- **作者与机构**：Soroush Mehri, Mehrdad Mehrbod, Mojtaba Ebadi, Maziar Gomrokchi *(Elementera)*
+- **原文地址**：[arXiv:2611.36697](https://arxiv.org/abs/2611.36697) · [PDF 直链](https://arxiv.org/pdf/2611.36697)
+- **深度分析**：
+  - **五层平均统计模型**：针对 **ChatGPT、Google AI Overviews 与 Perplexity** 的引用指标提出严格的计量可识别性框架，拆解隐藏在单一“可见度得分”背后的五层随机平均（单次抽样、观测时间点、用户提问、采集通道与外部不可见的模型内部子查询扇出）。
+  - **硬核数学结论**：严格证明要把“随机抽样噪声”与“真实可见度变化”拆开，**每个观测时间点对同一查询至少需要独立抽样 `2` 次（`>=2 draws per occasion`）**；如果只在问题维度做自助法重采样（Resampling Queries Only），会漏掉跨时间点方差——导致**题库加得越多，置信区间覆盖真实值的概率反而越低**！同时指出前端展示的引用列表受答案生成后二次筛选影响，并非底层检索源的无偏副本。
+  - **工程启示**：从数理统计上证明“单期多题单次提问”替代不了“同期同题重复抽样（Ask Again 稳定性快照）”。
 
 ---
 
@@ -217,7 +226,7 @@
 
 ---
 
-## 方向四：大规模生态实证——第三方媒体偏好、品牌马太效应、地域与归因（5 篇）
+## 方向四：大规模生态实证——第三方媒体偏好、品牌马太效应、地域与归因（6 篇）
 
 ### 4.1 Generative Engine Optimization: How to Dominate AI Search
 - **发表类型与时间**：**arXiv 预印本**（2025-09）
@@ -264,6 +273,15 @@
   - **真实流量准自然实验**：基于高流量知识站 `glasp.co` 的第一方服务端日志，将 2026 年 1 月接受 AEO 改造的页面子集与 **同一域名下未改造的其余数十万页面（同期同域对照组）** 做间断时间序列对比。
   - **去水分真相**：表面上看 ChatGPT 月度引流暴涨 **`5.7 倍`**，但同期 **啥也没改的同域对照页也涨了 `3.5 倍`**（纯靠 ChatGPT 自身活跃用户膨胀）！扣除大盘顺风车后，AEO 干预带来的真实独立增效为 **`1.82 倍`**（高互动有效访问 **`2.27 倍`**），且未对 Google 自然点击造成任何负面冲击。
 
+### 4.6 AI Crawler Access for AEO and GEO: Startup `robots.txt` Audit（600 家 YC 企业审计）
+- **发表类型与时间**：**arXiv 预印本**（2026-11 最新）
+- **作者与机构**：Soroush Mehri, Mojtaba Ebadi, Maziar Gomrokchi, Mehrdad Mehrbod *(Elementera)*
+- **原文地址**：[arXiv:2611.36714](https://arxiv.org/abs/2611.36714) · [PDF 直链](https://arxiv.org/pdf/2611.36714)
+- **深度分析**：
+  - **预注册分层抽样**：对 **`600` 家 Y Combinator 投资的 B2B、Fintech 与开发者工具公司官网** 执行预注册抽样（有效解析 `569` 份 `robots.txt`），使用严格遵循 **RFC 9309** 标准的解析器逐站核验 **22 个 AI 爬虫标识** 在 6 条常见路径上的准入策略。
+  - **关键定量结论**：`82.1%`（`467/569`）完全未单列任何 AI 爬虫（直接走默认 `*` 放行），仅 **`17.9%`（`102/569`）** 显式点名了至少一个 AI 爬虫。其中屏蔽 AI 搜索爬虫的仅占 **`0.5%`（`3/569`，且全为规则歧义项）**，没有任何一家网站在放开训练爬虫的同时单独封禁搜索爬虫（`0.0%`）；而有 **`3.2%`（`18/569`）** 封禁了至少一个训练爬虫，其中 **`2.6%`（`15/569`）精准执行了“封禁 `GPTBot` 训练爬虫、同时完全放行 `OAI-SearchBot` 搜索爬虫”的分流策略**。
+  - **工程交叉洞察**：论文作者在文末坦承 *"`robots.txt` 只声明意愿，并非真实访问控制，本研究未测量边缘拦截与爬虫真实行为"*——将其与我们下方的 **100 家 B2B SaaS 真实 HTTP 审计** 对照即可看清全貌：创业公司在主观意愿上几乎 `0%` 封杀 AI 搜索爬虫，但在 CDN/WAF 边缘网关层却有高达 **`7.0%` 的网站静默误杀了非 JS 检索请求（误拦率是主观封禁率的 10 倍以上）**！
+
 ---
 
 ## 方向五：电商导购、多意图匹配与生成式推荐排序（4 篇）
@@ -294,7 +312,7 @@
 
 ---
 
-## 方向六：黑帽抗性、对抗攻击、GEO 痕迹检测与治理风险（8 篇）
+## 方向六：黑帽抗性、对抗攻击、GEO 痕迹检测与治理风险（9 篇）
 
 ### 6.1 Unveiling the Resilience of LLM-Enhanced Search Engines against Black-Hat SEO Manipulation (`SEO-Bench`)
 - **发表会议与时间**：**ACM Web Conference (WWW 2026)**（2026-03）
@@ -348,11 +366,20 @@
 - **原文地址**：[arXiv:2606.12439](https://arxiv.org/abs/2606.12439) · [PDF 直链](https://arxiv.org/pdf/2606.12439) · [ICML 官方页](https://icml.cc/virtual/2026/poster/67185)
 - **深度分析**：从算法治理高度剖析 SEO 向 GEO 迁移的三大结构性风险：（1）单答案合成带来的头部集中度加剧；（2）隐藏在推理链内部的隐性商业影响；（3）学术界离线静态测试与工业界真实联网系统之间的巨大评估盲区。
 
+### 6.9 Security of Deep Research Agents: Attack Surface, Defenses & Agenda Seeding
+- **发表类型与时间**：**arXiv 预印本**（2026-11 最新）
+- **作者**：Yang Luo, Guangpu Chen, Yichen Liu, Zhaoyu Chen, Yifeng Gao, Zhiyang Ding, Qingni Shen, Zhonghai Wu
+- **原文地址**：[arXiv:2611.20045](https://arxiv.org/abs/2611.20045) · [PDF 直链](https://arxiv.org/pdf/2611.20045)
+- **深度分析**：
+  - **四阶段安全体系与 `3,520` 次沙盒攻防**：系统编码梳理了 34 篇自主深度研究（Deep Research）与搜索智能体安全文献，指出既往研究仅 **`26.5%`** 覆盖了最关键的 **“研究规划（Planning）”** 阶段。
+  - **新型攻击面（议程植入 Agenda Seeding）**：不同于写暗藏指令的提示词注入，攻击者完全不写任何控制指令，仅在外部网页中编造并铺设一个有利于自身的“虚构评测指标”。在同预算 **`3,520` 次沙盒深度调研实验** 中，传统提示词注入与普通 GEO 文风改写对多步 Deep Research Agent 几乎无效，但“议程植入”却能让目标在 **`16%–28%` 的最终深度报告中登顶首选**，且常规注入检测与查询锚定均无法拦截。
+  - **白帽工程启示**：揭示了 Deep Research 时代“评估标准定义权”的威力——正规技术品牌应通过发布**公开可复现、方法论透明的开源基准（如 CC0 原始 CSV 与开源评测 CLI）** 建立经得起溯源校验的行业评价标准，而非依赖虚构指标黑帽。
+
 ---
 
 ## 九、配套开源实证基准报告（`Innflows Research`）
 
-除上述 36 篇学术界论文外，**Innflows Research** 基于线上真实检索链路开源了两份可复现宏观 CSV 基准数据集（托管于姊妹仓库 [`innflows/awesome-geo-aeo/benchmarks`](https://github.com/innflows/awesome-geo-aeo/tree/main/benchmarks)）：
+除上述 39 篇学术界论文外，**Innflows Research** 基于线上真实检索链路开源了两份可复现宏观 CSV 基准数据集（托管于姊妹仓库 [`innflows/awesome-geo-aeo/benchmarks`](https://github.com/innflows/awesome-geo-aeo/tree/main/benchmarks)）：
 
 1. **[解析 ChatGPT 与 Gemini 的 36,000+ 原生 Fan-Out 搜索查询](https://www.innflows.com/blog/seo/how-chatgpt-and-gemini-search-the-web-36k-query-study)** *(2026-11)* —— 揭示双引擎查询预算差异（均值 `3.68` vs. `2.32` 次）、**`44.5%` vs. `0.0%` 的 `site:` 定向核验极化差异**（其中 `62.8%` 指向品牌官网）、Gemini 高达 `59.7%` 的 `best/top/vs` 榜单依赖度，以及无品牌词下的预训练头部品牌先验门控（中位数 `~70%` vs. `~39%`）。
 2. **[100 家公开 B2B SaaS 官网 AI 搜索就绪度基准审计](https://www.innflows.com/blog/seo/state-of-b2b-saas-ai-search-readiness-100-website-study)** *(2026-11)* —— 分赛道抽样审计 100 家 SaaS 根域名：实测 `72%` 已部署有效 `/llms.txt`、`7%` 在 Cloudflare/Vercel WAF 层误封非 JS 检索请求（`403/429`），且高达 `76.3%` 缺失 `SoftwareApplication` 结构化声明（可通过开源工具 [`npx @innflows/ai-readiness-audit`](https://github.com/innflows/website-ai-readiness-audit) 在本地一键复现体检）。
