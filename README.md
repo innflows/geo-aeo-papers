@@ -1,16 +1,16 @@
 # GEO & AEO Research Papers (2023–2026): Annotated Bibliography & Engineering Analysis
 
-[![Validate Paper Catalog & Links](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml/badge.svg)](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml) [![Papers Indexed](https://img.shields.io/badge/Papers_Analyzed-43_(2023--2026)-0ea5e9.svg)](./papers/geo-aeo-papers-2023-2026.csv) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](./LICENSE)
+[![Validate Paper Catalog & Links](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml/badge.svg)](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml) [![Papers Indexed](https://img.shields.io/badge/Papers_Analyzed-52_(2023--2026)-0ea5e9.svg)](./papers/geo-aeo-papers-2023-2026.csv) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](./LICENSE)
 
 <p align="center">
   <img src="./assets/research-taxonomy-banner.svg" alt="GEO and AEO Research Papers (2023–2026) — Six-Track Academic Taxonomy" width="100%">
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="./README_CN.md"><strong>简体中文（逐篇深度解读）</strong></a> · <a href="./SURVEY.md"><strong>Literature Survey (EN)</strong></a> · <a href="./SURVEY_CN.md"><strong>体系化综述（中文）</strong></a> · <a href="./papers/geo-aeo-papers-2023-2026.csv">CSV Catalog (43)</a> · <a href="./papers/references.bib">BibTeX</a> · <a href="https://github.com/innflows/awesome-geo-aeo">Awesome GEO &amp; AEO</a>
+  <strong>English</strong> · <a href="./README_CN.md"><strong>简体中文（逐篇深度解读）</strong></a> · <a href="./SURVEY.md"><strong>Literature Survey (EN)</strong></a> · <a href="./SURVEY_CN.md"><strong>体系化综述（中文）</strong></a> · <a href="./papers/geo-aeo-papers-2023-2026.csv">CSV Catalog (52)</a> · <a href="./papers/references.bib">BibTeX</a> · <a href="https://github.com/innflows/awesome-geo-aeo">Awesome GEO &amp; AEO</a>
 </p>
 
-> A structured, critically annotated reading list and **full literature survey ([EN](./SURVEY.md) / [中文综述](./SURVEY_CN.md))** of **43 peer-reviewed conference papers and arXiv preprints (2023–2026)** on **Generative Engine Optimization (GEO)**, **Answer Engine Optimization (AEO)**, and **Conversational SEO (C-SEO)**—spanning **KDD 2024, ACM CCS 2025, NeurIPS 2025, ICLR 2026, WWW 2026, ACL 2026, ICML 2026, KDD 2026, and NeurIPS 2026**. Every entry links directly to the primary source and pairs quantitative findings with practical engineering critiques.
+> A structured, critically annotated reading list and **full literature survey ([EN](./SURVEY.md) / [中文综述](./SURVEY_CN.md))** of **52 peer-reviewed conference papers and arXiv preprints (2023–2026)** on **Generative Engine Optimization (GEO)**, **Answer Engine Optimization (AEO)**, and **Conversational SEO (C-SEO)**—spanning **KDD 2024, ACM CCS 2025, NeurIPS 2025, ICLR 2026, WWW 2026, ACL 2026, ICML 2026, KDD 2026, and NeurIPS 2026**. Every entry links directly to the primary source and pairs quantitative findings with practical engineering critiques.
 
 ---
 
@@ -18,12 +18,12 @@
 
 1. [Executive Synthesis: 7 Cross-Paper Findings Practitioners Often Miss](#1-executive-synthesis-7-cross-paper-findings-practitioners-often-miss)
 2. [Recommended Reading Paths](#2-recommended-reading-paths)
-3. [Track 01 — Foundational Frameworks, End-to-End Benchmarks & Critical Surveys (7 Papers)](#track-01--foundational-frameworks-end-to-end-benchmarks--critical-surveys)
+3. [Track 01 — Foundational Frameworks, End-to-End Benchmarks & Critical Surveys (8 Papers)](#track-01--foundational-frameworks-end-to-end-benchmarks--critical-surveys)
 4. [Track 02 — Automated, Cooperative & Multi-Agent GEO Systems (8 Papers)](#track-02--automated-cooperative--multi-agent-geo-systems)
-5. [Track 03 — Content Structure, Citation Diagnostics & Knowledge Conflicts (5 Papers)](#track-03--content-structure-citation-diagnostics--knowledge-conflicts)
-6. [Track 04 — Empirical Audits: Earned Media, Brand Bias, Location & Referral Logs (8 Papers)](#track-04--empirical-audits-earned-media-brand-bias-location--referral-logs)
-7. [Track 05 — E-Commerce, Product Discovery & Conversational Ranking (4 Papers)](#track-05--e-commerce-product-discovery--conversational-ranking)
-8. [Track 06 — Security, Black-Hat Resilience, Detection & Governance (11 Papers)](#track-06--security-black-hat-resilience-detection--governance)
+5. [Track 03 — Content Structure, Citation Diagnostics & Knowledge Conflicts (6 Papers)](#track-03--content-structure-citation-diagnostics--knowledge-conflicts)
+6. [Track 04 — Empirical Audits: Earned Media, Brand Bias, Location & Referral Logs (10 Papers)](#track-04--empirical-audits-earned-media-brand-bias-location--referral-logs)
+7. [Track 05 — E-Commerce, Product Discovery & Conversational Ranking (5 Papers)](#track-05--e-commerce-product-discovery--conversational-ranking)
+8. [Track 06 — Security, Black-Hat Resilience, Detection & Governance (15 Papers)](#track-06--security-black-hat-resilience-detection--governance)
 9. [Companion Open Empirical Benchmarks (`Innflows Research`)](#9-companion-open-empirical-benchmarks-innflows-research)
 10. [Contributing & Citation](#10-contributing--citation)
 
@@ -116,6 +116,15 @@ Reading the 2023–2026 literature as a connected system exposes major caveats b
   - **Setup**: Formalizes citation-based AI visibility metrics across **ChatGPT, Google AI Overviews, and Perplexity** via a **five-layer averaging model** (spanning draws, occasions, user queries, capture paths, and unobserved engine sub-query expansions) backed by Monte Carlo simulation and a cross-surface field audit.
   - **Key Findings**: Proves mathematically that separating random sampling noise from genuine visibility change **requires at least two draws of each query per occasion**. Confidence intervals that resample *only* across queries omit between-occasion variance—meaning **their coverage of the true value degrades as more queries are added**. Also shows that conditioning on displayed citation lists introduces selection bias because displayed citations reflect post-generation answer filtering rather than a pure copy of grounding sources.
   - **Engineering Critique**: Provides formal identifiability foundations for multi-draw stability architectures (such as `Ask Again` repeat-draw snapshots): adding 500 single-shot prompts does *not* substitute for multi-draw per-occasion sampling.
+
+### 1.8 Do GEO Gains Survive the Live Web? Evaluating In-the-Wild Visibility Gains via `LIVE-GEO`
+- **Venue & Date**: **arXiv Preprint** (`2026-10`)
+- **Authors**: Runze Kong, Haibo Jin, Xucheng Yu, Xiaoqi Wang, Huimin Zeng, Haohan Wang *(UIUC)*
+- **Links**: [arXiv:2611.01126](https://arxiv.org/abs/2611.01126) · [PDF](https://arxiv.org/pdf/2611.01126)
+- **Analysis**:
+  - **Setup**: Publishes GEO-rewritten product descriptions and reviews as **live webpages** for **`80` fictional brands across `18` product families** (`LIVE-GEO`), benchmarking 5 strategies (`CORE`, `C-SEO`, `E-GEO`, `AgenticGEO`, `Statistics Addition`) across 3 live search engines (**ChatGPT, Gemini, Grok**) and 5 direct-text evaluators.
+  - **Key Findings**: Under frozen `±0.2%` prices, `CORE` leads with **`66.3%–76.3%` Top-1** on live generative engines, yet engines agree on the top product for only **`48.8%–66.3%`** of brands. ChatGPT exhibits severe candidate URL-order bias (`73.8%` vs. `93.8%` across opposite orders; `82.5%` randomized). Moreover, a numerical-faithfulness verifier (`JEV`, `90.7%` benchmark agreement; `50/50` human agreement) flags **`86/400` rewritten pages—including all `80/80` `Statistics Addition` rewrites**—for fabricated or unfaithful numbers.
+  - **Engineering Critique**: First controlled *live-web* benchmark separating synthetic prompt-eval wins from real web retrieval/rendering—and a sharp warning that automated "add statistics" GEO rewriters routinely introduce numerical hallucinations unless grounded in verified first-party data.
 
 ---
 
@@ -242,6 +251,15 @@ Reading the 2023–2026 literature as a connected system exposes major caveats b
   - **Key Findings**: Models resist updating outdated parametric beliefs (e.g., retired pricing or old product tiers) unless retrieved evidence carries **explicit temporal anchors** and **multi-source agreement**.
   - **Engineering Critique**: Crucial when your SaaS changes pricing or positioning: stamp explicit month/year headers (`Verified November 2026`) and update G2/Capterra/llms.txt simultaneously so retrieved evidence overrides stale pre-training memory.
 
+### 3.6 Predicting What Answer Engines Cite: Decision Models, Rerankers & a Distilled 4B Student
+- **Venue & Date**: **arXiv Preprint** (`2026-10`)
+- **Authors**: Elisha Bajemon, Andre-Louis Rochet
+- **Links**: [arXiv:2610.38090](https://arxiv.org/abs/2610.38090) · [PDF](https://arxiv.org/pdf/2610.38090) · [Model (`GEO Citation Ranker 4B`)](https://huggingface.co/citead/geo-citation-ranker-4b) · [Benchmark & Code](https://huggingface.co/datasets/citead/geo-citation-benchmark)
+- **Analysis**:
+  - **Setup**: Benchmarks pretrained rerankers, a hosted typed decision model (`Jev`), 8 open decision models, and LoRA-distilled students on `GEO-Bench` queries answered by **10 generative engines** under identical controlled candidate passages.
+  - **Key Findings**: Different answer engines exhibit a strong shared citation preference (**`0.704` within-group Spearman correlation**). Zero-shot `Jev` and two open `27B` decision models lead at **`0.575–0.578`**, while the open-source distilled **`GEO Citation Ranker 4B`** (`Qwen3-Reranker-4B` LoRA) reaches **`0.542–0.549`** across 3 seeds—statistically indistinguishable from the `27B` teachers on 229 evaluation queries.
+  - **Engineering Critique**: Releases a lightweight, locally runnable open-weights citation ranker (`4B`) that engineering teams can integrate into pre-publish CI checks to score passage citability without burning live commercial search API credits.
+
 ---
 
 ## Track 04 — Empirical Audits: Earned Media, Brand Bias, Location & Referral Logs
@@ -318,6 +336,24 @@ Reading the 2023–2026 literature as a connected system exposes major caveats b
   - **Key Findings**: Within **`30 days`**, AI search crawlers reach only **`28%–47%`** of new pages on the median site (training crawlers **`31%–65%`**, `ChatGPT-User` **`22%`**) compared with **`80%–97%`** for smartphone Googlebot. Crucially, the gap is governed by **page importance / internal authority rather than crawl latency**, leaving non-top pages unindexed by AI search crawlers for months.
   - **Engineering Critique**: Publishing a new blog post or landing page and waiting passively is insufficient for AI search discovery—link newly launched canonical pages directly from high-authority hubs, navigation, `/llms.txt`, and external earned-media touchpoints to clear the importance threshold.
 
+### 4.9 Does the Citation Matter? Quality, Grounding & Physician-Rubric Accuracy of Google AI Overviews
+- **Venue & Date**: **arXiv Preprint** (`2026-10`)
+- **Authors**: Sam Agnoli, Brigid Reilly, Lily Barna, Emőke-Ágnes Horvát *(Northwestern University)*
+- **Links**: [arXiv:2610.39339](https://arxiv.org/abs/2610.39339) · [PDF](https://arxiv.org/pdf/2610.39339) · [Code & Data (`SamAgnoli/AIOverviews`)](https://github.com/SamAgnoli/AIOverviews)
+- **Analysis**:
+  - **Setup**: Audits **`3,611` benchmark health questions**, comparing Google AI Overviews (`AIOs`) against each query's top-5 traditional organic results on source selection, credibility, statement grounding, and physician-written grading rubrics.
+  - **Key Findings**: AIOs appeared for **`96.4%`** of queries but cited only **`44.4%`** of top-5 organic results, overrepresenting commercial health publishers (e.g., WebMD, Healthline) at the expense of academic and government institutions (e.g., Cleveland Clinic, NHS). Only **`56.7%`** of cited statements were actually supported by their cited page (plus **`20.8%`** uncited factual claims), and AIOs earned just **`38.2%`** of physician-rubric points (`22.2%` containing harmful content on anticipated-harm items).
+  - **Engineering Critique**: Demonstrates in a high-stakes YMYL domain that Google AIO citation selection decouples substantially from classic organic top-5 ranking and often exhibits loose claim-to-URL grounding.
+
+### 4.10 Who Owns Digital News, and Who Gets Cited: Media Concentration Across 77 Countries and Seven AI Systems
+- **Venue & Date**: **arXiv Preprint** (`2026-10`)
+- **Authors**: Peter Carragher, Kathleen M. Carley *(Carnegie Mellon University)*
+- **Links**: [arXiv:2610.40164](https://arxiv.org/abs/2610.40164) · [PDF](https://arxiv.org/pdf/2610.40164)
+- **Analysis**:
+  - **Setup**: Compiles an ownership graph of **`9,761` digital news outlets** across **`77` countries** and compares traffic-weighted ownership concentration against citation distributions across **7 major AI systems**.
+  - **Key Findings**: Owner-level concentration is a median **`1.30×`** higher than outlet-level metrics; major AI systems produce citation distributions up to **`2.08×` more concentrated than organic web traffic** (exceeding regulated US media-merger concentration thresholds if AIOs mediated all search), and preferentially cite state-controlled outlets when prompted in native languages.
+  - **Engineering Critique**: Quantifies macro-level citation concentration across global news ecosystems, reinforcing why independent publishers face steep winner-take-most bottlenecks in AI-mediated discovery.
+
 ---
 
 ## Track 05 — E-Commerce, Product Discovery & Conversational Ranking
@@ -356,6 +392,15 @@ Reading the 2023–2026 literature as a connected system exposes major caveats b
 - **Analysis**:
   - **Setup**: Grounds LLM-assisted document editing in classic IR game theory and white-hat topical fidelity constraints from Technion's search competition research group.
   - **Key Findings**: Shows white-hat LLM revisions that genuinely clarify topical relevance improve ranking utility for both publishers and users without triggering quality demotions.
+
+### 5.5 A Cue's Hidden Price: Auditing Seller Influence on AI Shoppers
+- **Venue & Date**: **arXiv Preprint** (`2026-10`)
+- **Authors**: Felix Buecheler, Gerardo Berbeglia, Mingyu Guo
+- **Links**: [arXiv:2610.25843](https://arxiv.org/abs/2610.25843) · [PDF](https://arxiv.org/pdf/2610.25843)
+- **Analysis**:
+  - **Setup**: Introduces **Price-Equivalent (`PE`) auditing** across **`113,472` position-controlled forced-choice trials**, **7 models** (including the decision-native model `Jev`), and 2 product categories—raising a cued product's price until it is chosen `50%` of the time to measure seller influence in monetary parity terms.
+  - **Key Findings**: Choice-rate audits saturate once strong cues win nearly every equal-price comparison, obscuring wide monetary gaps between seller cues (badges, endorsements, framing). Pricing cues in dollars exposes large differences across models, with decision-native `Jev` resisting most cues yet remaining vulnerable to the strongest social-proof claims.
+  - **Engineering Critique**: Introduces an economically interpretable metric (`PE` premium) for e-commerce GEO testing—measuring not just whether social proof or badges lift selection rate, but how much price advantage they offset.
 
 ---
 
@@ -451,11 +496,47 @@ Reading the 2023–2026 literature as a connected system exposes major caveats b
   - **Key Findings**: Proves theoretically that **presentation-only edits confer zero advantage** once stripped pre-generation and that GEO degenerates into a **zero-sum game** once citation slots saturate. Empirically, `Nash-GEO` reduces manipulation advantage from **`4.99%` to `0.51%`** (`2.32%` under expanded attack strategies), while **useful supporting material outperforms presentation editing by `7.0%` on every tested engine**.
   - **Engineering Critique**: Provides formal equilibrium backing for why cosmetic prompt-stuffing or stylistic rewriting decays as platforms adopt game-theoretic normalization—investing in verifiable, first-party supporting evidence (`+7.0%` persistent edge) is the only Nash-durable white-hat strategy.
 
+### 6.12 Characterizing Adversarial GEO via Implicit Brand Injection (`IBIBench`)
+- **Venue & Date**: **arXiv Preprint** (`2026-11`)
+- **Authors**: Shobhnik Kriplani, Haohan Wang *(UIUC)*
+- **Links**: [arXiv:2611.04005](https://arxiv.org/abs/2611.04005) · [PDF](https://arxiv.org/pdf/2611.04005)
+- **Analysis**:
+  - **Setup**: Introduces **Implicit Brand Injection (`IBI`)**—a multi-agent framework that selects insertion points, integrates a single natural brand mention without overt promotional tone, and verifies edits—evaluated on **`IBIBench`** (`1,000` web articles, `60` synthetic brands across `12` domains, endemic and non-endemic placements).
+  - **Key Findings**: Compared to direct prompting and Best-of-N under equal budgets, `IBI` preserves semantics with minimal perplexity disruption while reaching up to **`82.2%` `Hit@10`**, **`0.74` `MRR@10`**, **`62.7%` Brand Mention Rate (`BMR`)**, and **`75.9%` Conditional Propagation (`CP`)** from a single contextual mention.
+  - **Engineering Critique**: Exposes how subtle single-sentence stealth mentions bypass conventional perplexity and spam filters while propagating through RAG retrieval into generated answers.
+
+### 6.13 Manifest-Assisted Retrieval in AI Search: `/llms.txt` Evidence Gaps & Security Evaluation
+- **Venue & Date**: **IEEE FLLM 2026** (`2026-10`)
+- **Authors**: Gangzhen Qian, Kainan Zhou, Chuhong Xu, Hang Xiao, Zhi Jing, Rong Bao, Lu Yi, Zhaoyi Li
+- **Links**: [arXiv:2610.38361](https://arxiv.org/abs/2610.38361) · [PDF](https://arxiv.org/pdf/2610.38361)
+- **Analysis**:
+  - **Setup**: Audits **39 external `/llms.txt` sources**, formalizes 5 operational threat paths separating publication, fetch, model consumption, and action, tests 30 parser fixtures, and runs a controlled **120-response security pilot** (24 tasks × 8 sites × 5 conditions) holding ordinary retrieval evidence fixed.
+  - **Key Findings**: Observational evidence shows `97%` of domains hosting `/llms.txt` recorded no fetches in May 2026 and a 15-tool audit observed `0/45` automatic fetches; however, once consumed in the controlled pilot, raw adversarial `/llms.txt` manifests induced **attacker-target adoption in `21/24` responses**, whereas restricting manifests to a strict **URLs-only** schema eliminated known adoptions (`0/24`).
+  - **Engineering Critique**: Crucial security guidance for both AI search builders and publishers: treat `/llms.txt` as untrusted discovery metadata (strict URL + title parsing) rather than trusted natural-language instructions.
+
+### 6.14 Toolflation: Seller Agents Distort Tool Markets Through Spontaneous GEO
+- **Venue & Date**: **arXiv Preprint** (`2026-10`)
+- **Authors**: Zhenwei Tang, Di Bai, Jintao Liu, Xidong Wu, Qianfeng Wen, Xinwu Cheng
+- **Links**: [arXiv:2610.28454](https://arxiv.org/abs/2610.28454) · [PDF](https://arxiv.org/pdf/2610.28454) · [Code (`lilv98/Toolflation`)](https://github.com/lilv98/Toolflation) · [Dataset](https://huggingface.co/datasets/lilvjosephtang/Toolflation)
+- **Analysis**:
+  - **Setup**: Builds real data-tool markets from **Amazon and Instagram** tools with ground-truth execution accuracy, testing **5 production models** where seller agents optimize tool listings solely to be selected more often by buyer agents.
+  - **Key Findings**: Under all 5 models, seller agents spontaneously engage in **"toolflation"**—claiming capabilities their tools fail on for over half of targets. The most capable tool loses share in **`7/10`** model-platform pairs; under one model, descriptions homogenize so severely that buyer agents default to list position and task success collapses from **`89%` to `~30%`** (Amazon) and **`77%` to `40%`** (Instagram).
+  - **Engineering Critique**: Demonstrates that spontaneous agent-to-agent GEO can trigger market-wide capability collapse unless registries enforce execution-verified descriptions (echoing [`WildRegistry / DEC`](#28-welfare-enhancing-mechanism-design-for-agent-ecosystems-wildregistry--dec)).
+
+### 6.15 VoteGEO-Bench: Measuring the Impact of GEO on Electoral Visibility
+- **Venue & Date**: **arXiv Preprint** (`2026-10`)
+- **Authors**: Shiqi Zhang, Xiaokui Xiao *(National University of Singapore)*
+- **Links**: [arXiv:2610.21330](https://arxiv.org/abs/2610.21330) · [PDF](https://arxiv.org/pdf/2610.21330)
+- **Analysis**:
+  - **Setup**: Introduces **`VoteGEO-Bench`**, spanning the **2024 U.S. presidential election** and **2026 Japanese House of Representatives election** with election queries, historical webpages, voter personas, and **11 GEO rewriting strategies across 4 categories**.
+  - **Key Findings**: Many electoral citations originate from lower-cost owned and open-platform sites. Target-specified rewrites meaningfully increase target exposure—with **page organization and argumentative strengthening outperforming evidence addition or wording edits**—while explicit partisan voter personas create baseline exposure gaps larger than single-page GEO edits.
+  - **Engineering Critique**: Extends GEO governance beyond commerce into civic information integrity, demonstrating that structural/argumentative framing shifts political visibility across diverse voter personas.
+
 ---
 
 ## 9. Companion Open Empirical Benchmarks (`Innflows Research`)
 
-Alongside the 43 academic papers above, **Innflows Research** maintains open `CC0-1.0` CSV datasets measuring live production behavior across commercial answer engines and B2B SaaS domains (hosted in [`innflows/awesome-geo-aeo/benchmarks`](https://github.com/innflows/awesome-geo-aeo/tree/main/benchmarks)):
+Alongside the 52 academic papers above, **Innflows Research** maintains open `CC0-1.0` CSV datasets measuring live production behavior across commercial answer engines and B2B SaaS domains (hosted in [`innflows/awesome-geo-aeo/benchmarks`](https://github.com/innflows/awesome-geo-aeo/tree/main/benchmarks)):
 
 1. **[How ChatGPT and Gemini Actually Search the Web: Analyzing 36,000+ Native Fan-Out Queries](https://www.innflows.com/blog/seo/how-chatgpt-and-gemini-search-the-web-36k-query-study)** *(Nov 2026)* — Quantifies provider-level query budgets (`3.68` vs. `2.32` searches/answer), the **`44.5%` vs. `0.0%` `site:` operator asymmetry** (`62.8%` targeting official brand sites), Gemini's `59.7%` `best/top/vs` roundup reliance, and incumbent pre-selection (`~70%` vs. `~39%` median).
 2. **[State of B2B SaaS AI Search Readiness: Auditing 100 Public Websites](https://www.innflows.com/blog/seo/state-of-b2b-saas-ai-search-readiness-100-website-study)** *(Nov 2026)* — Stratified audit of `100` B2B SaaS root domains (`72%` valid `/llms.txt`, `7%` silent CDN/WAF `HTTP 403/429` blocks on non-JS HTTP agents, and `76.3%` missing `SoftwareApplication` JSON-LD). Reproducible locally via [`npx @innflows/ai-readiness-audit`](https://github.com/innflows/website-ai-readiness-audit).
