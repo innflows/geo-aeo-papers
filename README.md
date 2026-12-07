@@ -1,16 +1,16 @@
 # GEO & AEO Research Papers (2023–2026): Annotated Bibliography & Engineering Analysis
 
-[![Validate Paper Catalog & Links](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml/badge.svg)](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml) [![Papers Indexed](https://img.shields.io/badge/Papers_Analyzed-39_(2023--2026)-0ea5e9.svg)](./papers/geo-aeo-papers-2023-2026.csv) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](./LICENSE)
+[![Validate Paper Catalog & Links](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml/badge.svg)](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml) [![Papers Indexed](https://img.shields.io/badge/Papers_Analyzed-43_(2023--2026)-0ea5e9.svg)](./papers/geo-aeo-papers-2023-2026.csv) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](./LICENSE)
 
 <p align="center">
   <img src="./assets/research-taxonomy-banner.svg" alt="GEO and AEO Research Papers (2023–2026) — Six-Track Academic Taxonomy" width="100%">
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="./README_CN.md"><strong>简体中文（逐篇深度解读）</strong></a> · <a href="./SURVEY.md"><strong>Literature Survey (EN)</strong></a> · <a href="./SURVEY_CN.md"><strong>体系化综述（中文）</strong></a> · <a href="./papers/geo-aeo-papers-2023-2026.csv">CSV Catalog (39)</a> · <a href="./papers/references.bib">BibTeX</a> · <a href="https://github.com/innflows/awesome-geo-aeo">Awesome GEO &amp; AEO</a>
+  <strong>English</strong> · <a href="./README_CN.md"><strong>简体中文（逐篇深度解读）</strong></a> · <a href="./SURVEY.md"><strong>Literature Survey (EN)</strong></a> · <a href="./SURVEY_CN.md"><strong>体系化综述（中文）</strong></a> · <a href="./papers/geo-aeo-papers-2023-2026.csv">CSV Catalog (43)</a> · <a href="./papers/references.bib">BibTeX</a> · <a href="https://github.com/innflows/awesome-geo-aeo">Awesome GEO &amp; AEO</a>
 </p>
 
-> A structured, critically annotated reading list and **full literature survey ([EN](./SURVEY.md) / [中文综述](./SURVEY_CN.md))** of **39 peer-reviewed conference papers and arXiv preprints (2023–2026)** on **Generative Engine Optimization (GEO)**, **Answer Engine Optimization (AEO)**, and **Conversational SEO (C-SEO)**—spanning **KDD 2024, ACM CCS 2025, NeurIPS 2025, ICLR 2026, WWW 2026, ACL 2026, ICML 2026, KDD 2026, and NeurIPS 2026**. Every entry links directly to the primary source and pairs quantitative findings with practical engineering critiques.
+> A structured, critically annotated reading list and **full literature survey ([EN](./SURVEY.md) / [中文综述](./SURVEY_CN.md))** of **43 peer-reviewed conference papers and arXiv preprints (2023–2026)** on **Generative Engine Optimization (GEO)**, **Answer Engine Optimization (AEO)**, and **Conversational SEO (C-SEO)**—spanning **KDD 2024, ACM CCS 2025, NeurIPS 2025, ICLR 2026, WWW 2026, ACL 2026, ICML 2026, KDD 2026, and NeurIPS 2026**. Every entry links directly to the primary source and pairs quantitative findings with practical engineering critiques.
 
 ---
 
@@ -21,9 +21,9 @@
 3. [Track 01 — Foundational Frameworks, End-to-End Benchmarks & Critical Surveys (7 Papers)](#track-01--foundational-frameworks-end-to-end-benchmarks--critical-surveys)
 4. [Track 02 — Automated, Cooperative & Multi-Agent GEO Systems (8 Papers)](#track-02--automated-cooperative--multi-agent-geo-systems)
 5. [Track 03 — Content Structure, Citation Diagnostics & Knowledge Conflicts (5 Papers)](#track-03--content-structure-citation-diagnostics--knowledge-conflicts)
-6. [Track 04 — Empirical Audits: Earned Media, Brand Bias, Location & Referral Logs (6 Papers)](#track-04--empirical-audits-earned-media-brand-bias-location--referral-logs)
+6. [Track 04 — Empirical Audits: Earned Media, Brand Bias, Location & Referral Logs (8 Papers)](#track-04--empirical-audits-earned-media-brand-bias-location--referral-logs)
 7. [Track 05 — E-Commerce, Product Discovery & Conversational Ranking (4 Papers)](#track-05--e-commerce-product-discovery--conversational-ranking)
-8. [Track 06 — Security, Black-Hat Resilience, Detection & Governance (9 Papers)](#track-06--security-black-hat-resilience-detection--governance)
+8. [Track 06 — Security, Black-Hat Resilience, Detection & Governance (11 Papers)](#track-06--security-black-hat-resilience-detection--governance)
 9. [Companion Open Empirical Benchmarks (`Innflows Research`)](#9-companion-open-empirical-benchmarks-innflows-research)
 10. [Contributing & Citation](#10-contributing--citation)
 
@@ -300,6 +300,24 @@ Reading the 2023–2026 literature as a connected system exposes major caveats b
   - **Key Findings**: Only **`17.9%` (`102/569`)** explicitly name at least one AI crawler (`82.1%` rely on default `*` rules). Crucially, just **`0.5%` (`3/569`)** block an AI search crawler (`0/569` block search crawlers while leaving training crawlers open), whereas **`3.2%` (`18/569`)** block at least one AI training crawler—and **`2.6%` (`15/569`)** selectively block training crawlers (`GPTBot`) while keeping AI search crawlers (`OAI-SearchBot`) open.
   - **Engineering Critique**: Confirms across `600` venture-backed startups that intentional `robots.txt` blocking of AI search bots is near zero (`0.5%`). Crucially, as the authors note, *"`robots.txt` states a request, not an access control"*—pairing this study with Innflows Research's 100-SaaS live HTTP audit reveals that **accidental CDN/WAF HTTP `403/429` blocks (`7.0%`) outnumber intentional `robots.txt` blocks by more than `10×`**.
 
+### 4.7 Refetch Times of AI Crawlers: A Paired Comparison with Googlebot
+- **Venue & Date**: **arXiv Preprint** (`2026-12`)
+- **Authors**: Jens E. d'Hondt, Joe Walsh
+- **Links**: [arXiv:2612.02670](https://arxiv.org/abs/2612.02670) · [PDF](https://arxiv.org/pdf/2612.02670)
+- **Analysis**:
+  - **Setup**: Paired **Kaplan-Meier survival analysis** measuring consecutive inter-visit intervals across **10 production crawlers** (8 AI crawlers spanning search, training, and user-triggered fetchers vs. smartphone and desktop Googlebot) on the same set of websites.
+  - **Key Findings**: Median refetch time is **`13 days`** for Googlebot vs. **`28 days`** for OpenAI's search crawler (`OAI-SearchBot`) and **`>90 days`** for Perplexity; among training crawlers, medians span **`6 days`** (Meta), **`46 days`** (Anthropic), and **`66 days`** (OpenAI), while OpenAI user-triggered fetchers (`ChatGPT-User`) return in **`10 days`** median.
+  - **Engineering Critique**: Explains why pricing, SKU, and policy updates often remain stale in AI answers for weeks after Google Search has refreshed them—critical pages should maintain clean `lastmod` XML sitemaps, low-latency SSR responses, and live-fetched canonical hubs so user-triggered fetchers bridge the multi-week search-crawler refetch lag.
+
+### 4.8 How Soon AI Crawlers Fetch New Pages: A Paired Comparison with Googlebot
+- **Venue & Date**: **arXiv Preprint** (`2026-12`)
+- **Authors**: Jens E. d'Hondt, Joe Walsh
+- **Links**: [arXiv:2612.05157](https://arxiv.org/abs/2612.05157) · [PDF](https://arxiv.org/pdf/2612.05157)
+- **Analysis**:
+  - **Setup**: Companion paired **Kaplan-Meier first-fetch survival study** across **`2,677` Prerender customer accounts**, tracking time-to-first-fetch for newly published URLs across **8 AI crawlers vs. Googlebot**.
+  - **Key Findings**: Within **`30 days`**, AI search crawlers reach only **`28%–47%`** of new pages on the median site (training crawlers **`31%–65%`**, `ChatGPT-User` **`22%`**) compared with **`80%–97%`** for smartphone Googlebot. Crucially, the gap is governed by **page importance / internal authority rather than crawl latency**, leaving non-top pages unindexed by AI search crawlers for months.
+  - **Engineering Critique**: Publishing a new blog post or landing page and waiting passively is insufficient for AI search discovery—link newly launched canonical pages directly from high-authority hubs, navigation, `/llms.txt`, and external earned-media touchpoints to clear the importance threshold.
+
 ---
 
 ## Track 05 — E-Commerce, Product Discovery & Conversational Ranking
@@ -415,11 +433,29 @@ Reading the 2023–2026 literature as a connected system exposes major caveats b
   - **Key Findings**: Finds that only **`26.5%`** of prior security work examines the **research planning stage**. Introduces **Agenda Seeding**—an instruction-free attack that plants a fabricated evaluation metric in web content rather than adversarial prompt commands. Across `3,520` runs, classic prompt injection and naive GEO perturbations are nearly ineffective against multi-step research agents, whereas Agenda Seeding elevates the attacker's target to **top pick in `16%–28%` of generated reports**, bypassing standard injection detectors and query anchoring.
   - **Engineering Critique**: Demonstrates why white-hat category leadership relies on transparent, reproducible open benchmarks (`CC0` CSVs and open-source CLIs) while motivating provenance-tagged evidence verification inside enterprise research agents.
 
+### 6.10 Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out
+- **Venue & Date**: **arXiv Preprint** (`2026-11`)
+- **Authors**: Meng Liu
+- **Links**: [arXiv:2611.37645](https://arxiv.org/abs/2611.37645) · [PDF](https://arxiv.org/pdf/2611.37645)
+- **Analysis**:
+  - **Setup**: **11-week longitudinal SERP panel + Difference-in-Differences (DiD)** natural experiment tracking publisher behavior following Google's **August 31, 2026** UK-ordered launch of a **penalty-free AI Overviews (AIO) opt-out** that lets sites leave AIO without losing classic Search rankings.
+  - **Key Findings**: Even with zero organic ranking penalty, **`>99.5%`** of websites—including publishers that actively block AI crawlers in `robots.txt`—remained cited in Google AI Overviews during week 1, and DiD estimates show **virtually zero detectable withdrawal through mid-November 2026**.
+  - **Engineering Critique**: Demonstrates that once AI answer boxes capture top-of-SERP attention, publishers face an asymmetric visibility lock-in—opting out removes citations without restoring lost clicks, reinforcing why structured attribution and conversion-ready landing pages outperform blanket opt-outs.
+
+### 6.11 Who Gets Cited? A Game-Theoretic Approach to Generative Engine Optimization (`Nash-GEO`)
+- **Venue & Date**: **arXiv Preprint** (`2026-12`)
+- **Authors**: Luyang Zhang, Jialu Wang, Beibei Li
+- **Links**: [arXiv:2612.00972](https://arxiv.org/abs/2612.00972) · [PDF](https://arxiv.org/pdf/2612.00972)
+- **Analysis**:
+  - **Setup**: Formalizes GEO as a multi-publisher **strategic game** against a generative engine and introduces **`Nash-GEO`**, a game-theoretic platform citation policy designed to neutralize manipulative presentation edits while rewarding substantive content.
+  - **Key Findings**: Proves theoretically that **presentation-only edits confer zero advantage** once stripped pre-generation and that GEO degenerates into a **zero-sum game** once citation slots saturate. Empirically, `Nash-GEO` reduces manipulation advantage from **`4.99%` to `0.51%`** (`2.32%` under expanded attack strategies), while **useful supporting material outperforms presentation editing by `7.0%` on every tested engine**.
+  - **Engineering Critique**: Provides formal equilibrium backing for why cosmetic prompt-stuffing or stylistic rewriting decays as platforms adopt game-theoretic normalization—investing in verifiable, first-party supporting evidence (`+7.0%` persistent edge) is the only Nash-durable white-hat strategy.
+
 ---
 
 ## 9. Companion Open Empirical Benchmarks (`Innflows Research`)
 
-Alongside the 39 academic papers above, **Innflows Research** maintains open `CC0-1.0` CSV datasets measuring live production behavior across commercial answer engines and B2B SaaS domains (hosted in [`innflows/awesome-geo-aeo/benchmarks`](https://github.com/innflows/awesome-geo-aeo/tree/main/benchmarks)):
+Alongside the 43 academic papers above, **Innflows Research** maintains open `CC0-1.0` CSV datasets measuring live production behavior across commercial answer engines and B2B SaaS domains (hosted in [`innflows/awesome-geo-aeo/benchmarks`](https://github.com/innflows/awesome-geo-aeo/tree/main/benchmarks)):
 
 1. **[How ChatGPT and Gemini Actually Search the Web: Analyzing 36,000+ Native Fan-Out Queries](https://www.innflows.com/blog/seo/how-chatgpt-and-gemini-search-the-web-36k-query-study)** *(Nov 2026)* — Quantifies provider-level query budgets (`3.68` vs. `2.32` searches/answer), the **`44.5%` vs. `0.0%` `site:` operator asymmetry** (`62.8%` targeting official brand sites), Gemini's `59.7%` `best/top/vs` roundup reliance, and incumbent pre-selection (`~70%` vs. `~39%` median).
 2. **[State of B2B SaaS AI Search Readiness: Auditing 100 Public Websites](https://www.innflows.com/blog/seo/state-of-b2b-saas-ai-search-readiness-100-website-study)** *(Nov 2026)* — Stratified audit of `100` B2B SaaS root domains (`72%` valid `/llms.txt`, `7%` silent CDN/WAF `HTTP 403/429` blocks on non-JS HTTP agents, and `76.3%` missing `SoftwareApplication` JSON-LD). Reproducible locally via [`npx @innflows/ai-readiness-audit`](https://github.com/innflows/website-ai-readiness-audit).

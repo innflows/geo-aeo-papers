@@ -28,7 +28,13 @@ ROOT = Path(__file__).resolve().parent.parent
 CSV_PATH = ROOT / "papers" / "geo-aeo-papers-2023-2026.csv"
 UA = "innflows-geo-aeo-papers-radar/1.0 (mailto:support@innflows.com)"
 
-ARXIV_QUERY = 'all:"Generative Engine Optimization" OR all:"Answer Engine Optimization"'
+ARXIV_QUERY = (
+    'all:"Generative Engine Optimization" '
+    'OR all:"Answer Engine Optimization" '
+    'OR all:"AI crawlers" '
+    'OR all:"AI Overviews" '
+    'OR all:"llms.txt"'
+)
 OPENALEX_QUERIES = [
     '"Generative Engine Optimization"',
     '"Answer Engine Optimization"',
@@ -43,6 +49,9 @@ POSITIVE_TERMS = (
     "generative search",
     "citation",
     "ai search",
+    "ai crawler",
+    "ai overviews",
+    "llms.txt",
     "llm-enhanced search",
     "search-augmented",
 )
