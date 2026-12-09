@@ -1,8 +1,8 @@
 # 生成式引擎优化（GEO）与答案引擎优化（AEO）学术研究综述（2023–2026）：从静态上下文改写到全链路检索博弈
 
 > **作者**：Innflows Research（[https://www.innflows.com](https://www.innflows.com)）  
-> **文献时间窗**：2023 年 11 月 — 2026 年 12 月（覆盖 KDD、NeurIPS、ICLR、ACL、WWW、ICML、ACM CCS、IEEE FLLM 等顶会及 arXiv 共 **52 篇核心文献**）  
-> **配套逐篇解析与原文库**：[`README_CN.md`（52 篇逐篇解读与直链）](./README_CN.md) · [`papers/geo-aeo-papers-2023-2026.csv`](./papers/geo-aeo-papers-2023-2026.csv) · [`SURVEY.md` (English Survey)](./SURVEY.md)
+> **文献时间窗**：2023 年 11 月 — 2026 年 12 月（覆盖 KDD、NeurIPS、ICLR、ACL、WWW、ICML、ACM CCS、IEEE FLLM 等顶会及 arXiv 共 **57 篇核心文献**）  
+> **配套逐篇解析与原文库**：[`README_CN.md`（57 篇逐篇解读与直链）](./README_CN.md) · [`papers/geo-aeo-papers-2023-2026.csv`](./papers/geo-aeo-papers-2023-2026.csv) · [`SURVEY.md` (English Survey)](./SURVEY.md)
 
 ---
 
@@ -10,13 +10,13 @@
 
 随着 ChatGPT Search、Google AI Overviews / AI Mode、Gemini、Perplexity、Claude 及豆包、DeepSeek、通义千问等检索增强型（RAG）答案引擎成为主流信息入口，信息分发范式正从传统的“关键词检索 + 十条蓝链排序（SERP）”转向“多查询扇出召回 + 多源证据合成 + 选择性外链归因”。自 Aggarwal 等人（KDD 2024）提出 **生成式引擎优化（Generative Engine Optimization, GEO）** 以来，学术界在短短三年内涌现出数十项实证、算法与安全研究。
 
-然而，业界实践中普遍存在对早期研究的片面解读——例如将静态上下文内的 `+40%` 曝光增益误读为全网自然流量保证，或混淆“模型吸收网页内容”与“模型给出显式外链引用”。本文系统梳理 2023–2026 年最具代表性的 **52 篇学术论文**，归纳出 **三年三代研究范式跃迁**，构建 **五阶段随机可见度漏斗模型**，对账 **六大核心争议与跨论文实证共识**，横向对比 **17 个主流评测基准与 6 类优化算法家族**，并提炼出经因果实验验证的工程落地与科学测量准则。
+然而，业界实践中普遍存在对早期研究的片面解读——例如将静态上下文内的 `+40%` 曝光增益误读为全网自然流量保证，或混淆“模型吸收网页内容”与“模型给出显式外链引用”。本文系统梳理 2023–2026 年最具代表性的 **57 篇学术论文**，归纳出 **三年三代研究范式跃迁**，构建 **五阶段随机可见度漏斗模型**，对账 **六大核心争议与跨论文实证共识**，横向对比 **17 个主流评测基准与 6 类优化算法家族**，并提炼出经因果实验验证的工程落地与科学测量准则。
 
 ---
 
 ## 一、三年三代：GEO / AEO 学术研究的演进脉络（2023–2026）
 
-纵观 52 篇核心文献，GEO 研究并非线性堆叠，而是经历了两次深刻的“自我纠偏”，形成了清晰的**三代演进轨迹**：
+纵观 57 篇核心文献，GEO 研究并非线性堆叠，而是经历了两次深刻的“自我纠偏”，形成了清晰的**三代演进轨迹**：
 
 ### 1. 第一代（2023.11 – 2024）：静态上下文改写与对抗脆弱性初探
 - **代表文献**：[`GEO` (KDD 2024)](https://arxiv.org/abs/2311.09735)、[`Manipulating LLMs / STS` (Harvard 2024)](https://arxiv.org/abs/2404.07981)、[`Preference Manipulation Attacks` (ETH Zurich 2024)](https://arxiv.org/abs/2406.18382)、[`ConflictBank` (2024)](https://arxiv.org/abs/2408.12076)、[`GASLITE` (ACM CCS 2025)](https://arxiv.org/abs/2412.20953)。
@@ -62,7 +62,7 @@ flowchart LR
 
 ## 三、六大核心争议与跨论文实证共识对账
 
-将 52 篇论文交叉比对，可以清晰终结当前行业内最常见的六大争论：
+将 57 篇论文交叉比对，可以清晰终结当前行业内最常见的六大争论：
 
 ### 争论 1：传统 SEO 已经过时了吗？直接按 LLM 喜好重写全文就行？
 - **学术界结论：明确否定。**
@@ -167,4 +167,4 @@ flowchart LR
 
 ---
 
-*欲查阅全部 52 篇论文的逐篇作者、发表会议、原文/PDF 链接与单篇详细拆解，请继续阅读 👉 [**《GEO & AEO 52 篇论文逐篇深度解读目录》（`README_CN.md`）**](./README_CN.md)。*
+*欲查阅全部 57 篇论文的逐篇作者、发表会议、原文/PDF 链接与单篇详细拆解，请继续阅读 👉 [**《GEO & AEO 57 篇论文逐篇深度解读目录》（`README_CN.md`）**](./README_CN.md)。*

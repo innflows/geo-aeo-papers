@@ -1,7 +1,7 @@
 # A Synthesis of Generative & Answer Engine Optimization Research (2023–2026): From In-Context Rewriting to End-to-End Retrieval Games
 
 > **Author**: Innflows Research ([https://www.innflows.com](https://www.innflows.com))  
-> **Literature Window**: November 2023 – December 2026 (**52 core studies** across KDD, NeurIPS, ICLR, ACL, WWW, ICML, ACM CCS, IEEE FLLM, and arXiv)  
+> **Literature Window**: November 2023 – December 2026 (**57 core studies** across KDD, NeurIPS, ICLR, ACL, WWW, ICML, ACM CCS, IEEE FLLM, and arXiv)  
 > **Annotated Bibliography & Exports**: [`README.md` (52 Paper Analyses)](./README.md) · [`papers/geo-aeo-papers-2023-2026.csv`](./papers/geo-aeo-papers-2023-2026.csv) · [`SURVEY_CN.md`（中文完整综述）](./SURVEY_CN.md)
 
 ---

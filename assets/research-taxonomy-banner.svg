@@ -25,7 +25,7 @@
   <text x="204" y="45" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="700" letter-spacing="0.8">GEO &amp; AEO RESEARCH DIGEST · 2023–2026</text>
 
   <text x="44" y="88" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="800">Generative &amp; Answer Engine Optimization Papers</text>
-  <text x="44" y="114" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5">52 verified arXiv, KDD, NeurIPS, ICLR, ACL, ICML &amp; WWW studies — canonical links, quantitative findings &amp; engineering analysis</text>
+  <text x="44" y="114" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5">57 verified arXiv, KDD, NeurIPS, ICLR, ACL, ICML, WWW &amp; journal studies — canonical links, findings &amp; analysis</text>
 
   <!-- Row 1 -->
   <rect x="44" y="136" width="356" height="104" rx="11" fill="url(#card)" stroke="#233549" stroke-width="1.2"/>
