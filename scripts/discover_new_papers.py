@@ -230,10 +230,32 @@ def fetch_candidates(days: int, max_results: int) -> list[dict[str, object]]:
     return sorted(found.values(), key=lambda r: str(r["published"]), reverse=True)
 
 
-def render_markdown(candidates: list[dict[str, object]], days: int) -> str:
+MAX_ABSTRACT_CHARS = 420
+MAX_ISSUE_BODY_CHARS = 60000
+
+
+def truncate_text(text: str, limit: int) -> str:
+    clean = " ".join(text.split())
+    if len(clean) <= limit:
+        return clean
+    cut = clean[: limit - 1].rsplit(" ", 1)[0]
+    return (cut if len(cut) >= limit // 2 else clean[: limit - 1]).rstrip(".,;:") + "…"
+
+
+def format_authors(authors: list[str], max_authors: int = 8) -> str:
+    if len(authors) <= max_authors:
+        return ", ".join(authors)
+    return f"{', '.join(authors[:max_authors])}, et al. (+{len(authors) - max_authors})"
+
+
+def render_markdown(
+    candidates: list[dict[str, object]],
+    days: int,
+    max_body_chars: int = MAX_ISSUE_BODY_CHARS,
+) -> str:
     _, known_titles = load_existing()
     today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
-    lines = [
+    header_lines = [
         f"# Paper Radar — Unindexed GEO & AEO Papers (Last {days} Days)",
         "",
         f"- **Scan Date (UTC)**: `{today}` (`arXiv` + `OpenAlex` cross-index)",
@@ -242,29 +264,72 @@ def render_markdown(candidates: list[dict[str, object]], days: int) -> str:
         "",
     ]
     if not candidates:
-        lines.append("No new unindexed GEO/AEO papers detected in this window.")
-        return "\n".join(lines) + "\n"
+        header_lines.append("No new unindexed GEO/AEO papers detected in this window.")
+        return "\n".join(header_lines) + "\n"
+
+    rendered_parts = ["\n".join(header_lines)]
+    current_len = len(rendered_parts[0])
+    reserve_chars = 1200  # room for overflow list / truncation footer
+    overflow_start: int | None = None
 
     for idx, c in enumerate(candidates, start=1):
-        authors_str = ", ".join(c["authors"])  # type: ignore[arg-type]
-        lines.extend([
+        authors = c["authors"]  # type: ignore[assignment]
+        authors_str = format_authors(authors)  # type: ignore[arg-type]
+        bibtex_authors = " and ".join(authors[:12]) + (" and others" if len(authors) > 12 else "")  # type: ignore[index]
+        abstract_str = truncate_text(str(c["abstract"]), MAX_ABSTRACT_CHARS)
+        block = "\n".join([
             f"## {idx}. [{c['title']}]({c['url']})",
             f"- **Published**: `{c['published']}` · *{c['venue_note']}*",
             f"- **Authors**: {authors_str}",
             f"- **Links**: [Primary Source]({c['url']}) · [PDF / Full Text]({c['pdf_url']})",
-            f"- **Abstract**: {c['abstract']}",
+            f"- **Abstract**: {abstract_str}",
+            "",
+            "<details><summary>BibTeX</summary>",
             "",
             "```bibtex",
             f"@misc{{{c['cite_key']},",
             f"  title        = {{{c['title']}}},",
-            f"  author       = {{{' and '.join(c['authors'])}}},",  # type: ignore[arg-type]
+            f"  author       = {{{bibtex_authors}}},",
             f"  year         = {{{str(c['published'])[:4]}}},",
             f"  howpublished = {{\\url{{{c['url']}}}}}",
             "}",
             "```",
+            "</details>",
             "",
         ])
-    return "\n".join(lines)
+        if current_len + len(block) + reserve_chars > max_body_chars:
+            overflow_start = idx
+            break
+        rendered_parts.append(block)
+        current_len += len(block)
+
+    if overflow_start is not None:
+        remaining = candidates[overflow_start - 1 :]
+        overflow_lines = [
+            "---",
+            "",
+            f"## Additional Candidates ({overflow_start}–{len(candidates)}, compact list to stay within GitHub's 65,536-char issue limit)",
+            "",
+        ]
+        omitted = 0
+        for offset, c in enumerate(remaining):
+            num = overflow_start + offset
+            line = f"- **{num}.** [{c['title']}]({c['url']}) (`{c['published']}` · *{c['venue_note']}*)"
+            if current_len + sum(len(x) + 1 for x in overflow_lines) + len(line) + 200 > max_body_chars:
+                omitted = len(remaining) - offset
+                break
+            overflow_lines.append(line)
+        if omitted > 0:
+            overflow_lines.extend([
+                "",
+                f"> … plus **{omitted}** additional candidates omitted to stay below GitHub's 65,536-character issue body limit (inspect workflow run logs or `candidates.json`).",
+            ])
+        rendered_parts.append("\n".join(overflow_lines) + "\n")
+
+    output = "\n".join(rendered_parts)
+    if len(output) > max_body_chars:
+        output = output[: max_body_chars - 80].rstrip() + "\n\n> (Truncated to stay within GitHub issue body limit.)\n"
+    return output
 
 
 def main() -> int:
