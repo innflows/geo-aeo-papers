@@ -1,16 +1,16 @@
 # GEO & AEO Research Papers (2023–2026): Annotated Bibliography & Engineering Analysis
 
-[![Validate Paper Catalog & Links](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml/badge.svg)](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml) [![Papers Indexed](https://img.shields.io/badge/Papers_Analyzed-57_(2023--2026)-0ea5e9.svg)](./papers/geo-aeo-papers-2023-2026.csv) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](./LICENSE)
+[![Validate Paper Catalog & Links](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml/badge.svg)](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml) [![Papers Indexed](https://img.shields.io/badge/Papers_Analyzed-60_(2023--2026)-0ea5e9.svg)](./papers/geo-aeo-papers-2023-2026.csv) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](./LICENSE)
 
 <p align="center">
   <img src="./assets/research-taxonomy-banner.svg" alt="GEO and AEO Research Papers (2023–2026) — Six-Track Academic Taxonomy" width="100%">
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="./README_CN.md"><strong>简体中文（逐篇深度解读）</strong></a> · <a href="./SURVEY.md"><strong>Literature Survey (EN)</strong></a> · <a href="./SURVEY_CN.md"><strong>体系化综述（中文）</strong></a> · <a href="./papers/geo-aeo-papers-2023-2026.csv">CSV Catalog (57)</a> · <a href="./papers/references.bib">BibTeX</a> · <a href="https://github.com/innflows/awesome-geo-aeo">Awesome GEO &amp; AEO</a>
+  <strong>English</strong> · <a href="./README_CN.md"><strong>简体中文（逐篇深度解读）</strong></a> · <a href="./SURVEY.md"><strong>Literature Survey (EN)</strong></a> · <a href="./SURVEY_CN.md"><strong>体系化综述（中文）</strong></a> · <a href="./papers/geo-aeo-papers-2023-2026.csv">CSV Catalog (60)</a> · <a href="./papers/references.bib">BibTeX</a> · <a href="https://github.com/innflows/awesome-geo-aeo">Awesome GEO &amp; AEO</a>
 </p>
 
-> A structured, critically annotated reading list and **full literature survey ([EN](./SURVEY.md) / [中文综述](./SURVEY_CN.md))** of **57 peer-reviewed papers, journal articles, and empirical preprints (2023–2026)** on **Generative Engine Optimization (GEO)**, **Answer Engine Optimization (AEO)**, and **Conversational SEO (C-SEO)**—spanning **KDD 2024, ACM CCS 2025, NeurIPS 2025, ICLR 2026, WWW 2026, ACL 2026, ICML 2026, KDD 2026, NeurIPS 2026, and MDPI Data 2026**. Every entry links directly to the primary source and pairs quantitative findings with practical engineering critiques.
+> A structured, critically annotated reading list and **full literature survey ([EN](./SURVEY.md) / [中文综述](./SURVEY_CN.md))** of **60 peer-reviewed papers, journal articles, and empirical preprints (2023–2026)** on **Generative Engine Optimization (GEO)**, **Answer Engine Optimization (AEO)**, and **Conversational SEO (C-SEO)**—spanning **KDD 2024, ACM CCS 2025, NeurIPS 2025, ICLR 2026, WWW 2026, ACL 2026, ICML 2026, KDD 2026, NeurIPS 2026, MDPI Data 2026, and MDPI BDCC 2026**. Every entry links directly to the primary source and pairs quantitative findings with practical engineering critiques.
 
 ---
 
@@ -20,8 +20,8 @@
 2. [Recommended Reading Paths](#2-recommended-reading-paths)
 3. [Track 01 — Foundational Frameworks, End-to-End Benchmarks & Critical Surveys (9 Papers)](#track-01--foundational-frameworks-end-to-end-benchmarks--critical-surveys)
 4. [Track 02 — Automated, Cooperative & Multi-Agent GEO Systems (9 Papers)](#track-02--automated-cooperative--multi-agent-geo-systems)
-5. [Track 03 — Content Structure, Citation Diagnostics & Knowledge Conflicts (6 Papers)](#track-03--content-structure-citation-diagnostics--knowledge-conflicts)
-6. [Track 04 — Empirical Audits: Earned Media, Brand Bias, Location & Referral Logs (13 Papers)](#track-04--empirical-audits-earned-media-brand-bias-location--referral-logs)
+5. [Track 03 — Content Structure, Citation Diagnostics & Knowledge Conflicts (8 Papers)](#track-03--content-structure-citation-diagnostics--knowledge-conflicts)
+6. [Track 04 — Empirical Audits: Earned Media, Brand Bias, Location & Referral Logs (14 Papers)](#track-04--empirical-audits-earned-media-brand-bias-location--referral-logs)
 7. [Track 05 — E-Commerce, Product Discovery & Conversational Ranking (5 Papers)](#track-05--e-commerce-product-discovery--conversational-ranking)
 8. [Track 06 — Security, Black-Hat Resilience, Detection & Governance (15 Papers)](#track-06--security-black-hat-resilience-detection--governance)
 9. [Companion Open Empirical Benchmarks (`Innflows Research`)](#9-companion-open-empirical-benchmarks-innflows-research)
@@ -278,6 +278,24 @@ Reading the 2023–2026 literature as a connected system exposes major caveats b
   - **Key Findings**: Different answer engines exhibit a strong shared citation preference (**`0.704` within-group Spearman correlation**). Zero-shot `Jev` and two open `27B` decision models lead at **`0.575–0.578`**, while the open-source distilled **`GEO Citation Ranker 4B`** (`Qwen3-Reranker-4B` LoRA) reaches **`0.542–0.549`** across 3 seeds—statistically indistinguishable from the `27B` teachers on 229 evaluation queries.
   - **Engineering Critique**: Releases a lightweight, locally runnable open-weights citation ranker (`4B`) that engineering teams can integrate into pre-publish CI checks to score passage citability without burning live commercial search API credits.
 
+### 3.7 Optimizing Educational Content for AI Citation: A Multi-Design Field Study Across Four Generative AI Platforms
+- **Venue & Date**: **Big Data and Cognitive Computing (MDPI, Peer-Reviewed Journal)** (`2026-12`, Vol. 10, Issue 12, Art. 423)
+- **Authors**: Dalia Gamal Saleh, Ahmed Ahmed Hesham Sedky, Saleh Mesbah Elkaffas, Iman Ismail Nassef
+- **Links**: [DOI:10.3390/bdcc10120423](https://doi.org/10.3390/bdcc10120423) · [PDF](https://www.mdpi.com/2504-2289/10/12/423/pdf)
+- **Analysis**:
+  - **Setup**: 18-month multi-design field experiment across **`630` hosted English course pages** and **4 generative AI official APIs** (`15` standardized prompts per platform), combining a primary **randomized controlled trial (`n = 200`)** with propensity-score matching (PSM), interrupted time series (ITS), and regression discontinuity (RDD) using exact target-page URL matches in structured citation fields.
+  - **Key Findings**: Baseline faculty-reviewed course pages earned only `1.05–1.45` citations/page/month (`1.8%–2.4%` of 60 query opportunities). Applying a bundled GEO intervention (**JSON-LD structured data, citation enrichment, entity optimization, and content expansion**) lifted RCT citations from **`1.08` to `3.35`/page/month (`+210.2%`, 95% CI `2.02–2.52`)**, corroborated by PSM (`+188.9%`), ITS (`+209.5%`), and RDD (`+172.4%`).
+  - **Engineering Critique**: Rare long-horizon peer-reviewed RCT on live commercial APIs measuring exact-URL citations rather than synthetic RAG contexts; note the bundle is evaluated jointly, so individual lever attribution (e.g., JSON-LD vs. content expansion) remains pooled.
+
+### 3.8 Google AI Overview Citations for Query Clustering: Comparison with Organic Results and Text Embeddings
+- **Venue & Date**: **Zenodo Preprint** (`2026-12`)
+- **Authors**: Mahdi Talebnezhad, Niloofar Bakhoda, Naji Yazdi *(SerpX; University of Victoria)*
+- **Links**: [DOI:10.5281/zenodo.24980927](https://doi.org/10.5281/zenodo.24980927)
+- **Analysis**:
+  - **Setup**: Compares **Google AI Overview (`AIO`) cited-source overlap**, classic **organic top-10 SERP overlap**, and **query text embeddings** for topic/intent clustering across two independent datasets: **Set A** (`480` English informational queries = `240` paraphrase pairs across `120` topics) and pre-specified validation **Set B** (`260` queries).
+  - **Key Findings**: Paraphrase pairs share **`7.8×` more Google AIO cited sources than organic top-10 URLs** in Set A (mean Jaccard **`0.611` vs. `0.078`**, 95% CI `0.477–0.587`; Set B **`5.2×`**, `0.290` vs. `0.055`), while distinct questions on the same topic share few sources (`0.099` vs. `0.009`). AIO overlap recovers author-defined topics markedly better than classic SERP overlap (Adjusted Rand Index **`0.849` vs. `0.410`** in Set A; **`0.613` vs. `0.260`** in Set B).
+  - **Engineering Critique**: Practical measurement insight for GEO keyword-clustering pipelines: Google AIO citation sets are far more paraphrase-invariant than classic top-10 organic SERPs, confirming that canonical topic pages survive query rephrasing even when underlying SERP rankings shuffle.
+
 ---
 
 ## Track 04 — Empirical Audits: Earned Media, Brand Bias, Location & Referral Logs
@@ -398,6 +416,15 @@ Reading the 2023–2026 literature as a connected system exposes major caveats b
   - **Setup**: Cross-sectional empirical audit of **`264` unique Philippine listed-company domains** across **`39` crawler and content-control tokens** (`10,296` token-level policy decisions with Wilson CIs, McNemar, and Fisher exact tests).
   - **Key Findings**: Among `221` domains with observable `robots.txt` policies, only **`4.1%` (`9/221`)** declare explicitly named AI crawler restrictions (`6` blanket, `3` partial-path; missing-data bounds `3.4%–19.7%` across all `264` domains, plus `9` additional domains blocking `GPTBot` via generic wildcard rules).
   - **Engineering Critique**: Valuable emerging-market enterprise counterpart to the YC startup audit ([`2611.36714`](#46-ai-crawler-access-for-aeo-and-geo-startup-robotstxt-audit-n--600-yc-companies)), confirming low explicit `robots.txt` AI-blocking rates globally while highlighting unresolved/unreachable policy fetch rates (`43/264`).
+
+### 4.14 Routed Through the Map: Where an LLM Answer Engine Sends Users for Local-Business Queries
+- **Venue & Date**: **Zenodo Preprint** (`2026-12`)
+- **Authors**: Gabriel Yee *(SORIS)*
+- **Links**: [DOI:10.5281/zenodo.24961118](https://doi.org/10.5281/zenodo.24961118) · [PDF](https://zenodo.org/records/24961119/files/PAPER-Routed-Through-the-Map.pdf)
+- **Analysis**:
+  - **Setup**: Sends **`560` templated local-business queries** (`14` industries, `42` services, `4` Malaysian cities, `3` intents, English & Bahasa Malaysia) plus a 2–4 day repeat run to OpenAI `gpt-4o-mini` with web search via the Responses API, classifying all **`3,350` outbound links** with cluster-bootstrap CIs and permutation tests.
+  - **Key Findings**: **`90.5%` (`3,031/3,350`; 95% CI `88.0%–92.8%`)** of links pointed to dynamically generated **Google Maps search URLs** rather than publisher websites (`440/541` linked answers linked *only* to Maps). Share varied by intent (**`98.6%`** for `"best"` vs. `~85%` for `"cheapest"`/`"most reviews"`, `p < 0.001`) and industry (`70.5%` insurance to `100%` automotive/beauty, `p < 0.01`); the repeat run confirmed `89.6%` Maps routing with **`65.4%`** named-business persistence.
+  - **Engineering Critique**: Direct boundary condition on local-service GEO: when answer engines route `>90%` of local commercial traffic straight to Maps search cards, on-site blog copy alone cannot intercept outbound clicks unless paired with structured local entity/Maps presence.
 
 ---
 
