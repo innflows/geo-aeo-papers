@@ -1,16 +1,16 @@
 # GEO & AEO Research Papers (2023–2026): Annotated Bibliography & Engineering Analysis
 
-[![Validate Paper Catalog & Links](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml/badge.svg)](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml) [![Papers Indexed](https://img.shields.io/badge/Papers_Analyzed-64_(2023--2026)-0ea5e9.svg)](./papers/geo-aeo-papers-2023-2026.csv) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](./LICENSE)
+[![Validate Paper Catalog & Links](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml/badge.svg)](https://github.com/innflows/geo-aeo-papers/actions/workflows/validate.yml) [![Papers Indexed](https://img.shields.io/badge/Papers_Analyzed-65_(2023--2026)-0ea5e9.svg)](./papers/geo-aeo-papers-2023-2026.csv) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](./LICENSE)
 
 <p align="center">
   <img src="./assets/research-taxonomy-banner.svg" alt="GEO and AEO Research Papers (2023–2026) — Six-Track Academic Taxonomy" width="100%">
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="./README_CN.md"><strong>简体中文（逐篇深度解读）</strong></a> · <a href="./SURVEY.md"><strong>Literature Survey (EN)</strong></a> · <a href="./SURVEY_CN.md"><strong>体系化综述（中文）</strong></a> · <a href="./papers/geo-aeo-papers-2023-2026.csv">CSV Catalog (64)</a> · <a href="./papers/references.bib">BibTeX</a> · <a href="https://github.com/innflows/awesome-geo-aeo">Awesome GEO &amp; AEO</a> · <a href="https://www.innflows.com/tools/ai-readiness-checker">Free AI-Readiness Checker</a>
+  <strong>English</strong> · <a href="./README_CN.md"><strong>简体中文（逐篇深度解读）</strong></a> · <a href="./SURVEY.md"><strong>Literature Survey (EN)</strong></a> · <a href="./SURVEY_CN.md"><strong>体系化综述（中文）</strong></a> · <a href="./papers/geo-aeo-papers-2023-2026.csv">CSV Catalog (65)</a> · <a href="./papers/references.bib">BibTeX</a> · <a href="https://github.com/innflows/awesome-geo-aeo">Awesome GEO &amp; AEO</a> · <a href="https://www.innflows.com/tools/ai-readiness-checker">Free AI-Readiness Checker</a>
 </p>
 
-> A structured, critically annotated reading list and **full literature survey ([EN](./SURVEY.md) / [中文综述](./SURVEY_CN.md))** of **64 peer-reviewed papers, journal articles, and empirical preprints (2023–2026)** on **Generative Engine Optimization (GEO)**, **Answer Engine Optimization (AEO)**, and **Conversational SEO (C-SEO)**—spanning **KDD 2024, ACM CCS 2025, NeurIPS 2025, ICLR 2026, WWW 2026, ACL 2026, ICML 2026, KDD 2026, NeurIPS 2026, MDPI Data 2026, and MDPI BDCC 2026**. Every entry links directly to the primary source and pairs quantitative findings with practical engineering critiques.
+> A structured, critically annotated reading list and **full literature survey ([EN](./SURVEY.md) / [中文综述](./SURVEY_CN.md))** of **65 peer-reviewed papers, journal articles, and empirical preprints (2023–2026)** on **Generative Engine Optimization (GEO)**, **Answer Engine Optimization (AEO)**, and **Conversational SEO (C-SEO)**—spanning **KDD 2024, ACM CCS 2025, NeurIPS 2025, ICLR 2026, WWW 2026, ACL 2026, ICML 2026, KDD 2026, NeurIPS 2026, MDPI Data 2026, and MDPI BDCC 2026**. Every entry links directly to the primary source and pairs quantitative findings with practical engineering critiques.
 
 ---
 
@@ -18,7 +18,7 @@
 
 1. [Executive Synthesis: 7 Cross-Paper Findings Practitioners Often Miss](#1-executive-synthesis-7-cross-paper-findings-practitioners-often-miss)
 2. [Recommended Reading Paths](#2-recommended-reading-paths)
-3. [Track 01 — Foundational Frameworks, End-to-End Benchmarks & Critical Surveys (9 Papers)](#track-01--foundational-frameworks-end-to-end-benchmarks--critical-surveys)
+3. [Track 01 — Foundational Frameworks, End-to-End Benchmarks & Critical Surveys (10 Papers)](#track-01--foundational-frameworks-end-to-end-benchmarks--critical-surveys)
 4. [Track 02 — Automated, Cooperative & Multi-Agent GEO Systems (9 Papers)](#track-02--automated-cooperative--multi-agent-geo-systems)
 5. [Track 03 — Content Structure, Citation Diagnostics & Knowledge Conflicts (8 Papers)](#track-03--content-structure-citation-diagnostics--knowledge-conflicts)
 6. [Track 04 — Empirical Audits: Earned Media, Brand Bias, Location & Referral Logs (17 Papers)](#track-04--empirical-audits-earned-media-brand-bias-location--referral-logs)
@@ -134,6 +134,17 @@ Reading the 2023–2026 literature as a connected system exposes major caveats b
   - **Setup**: Maps the bibliometric citation genealogy of GEO from an OpenAlex snapshot (`516` matching records merged into `415` canonical core works; `140` referenced works supplying `1,376` non-self citations).
   - **Key Findings**: Finds that **`64.3%`** of indexed GEO records are grey literature; **Computer Science receives `78.2%`** (`95% CI: 71.5%–84.2%`) of citations vs. only **`5.5%`** for pre-2023 SEO and adversarial IR, with PageRank, RAG, and generative search verifiability feeding Aggarwal et al. (2024, cited by `119` GEO works).
   - **Engineering Critique**: Confirms quantitatively that scholarly GEO evolved from IR and LLM systems research rather than practitioner SEO—and reinforces why curated bibliographies must aggressively filter out non-empirical grey-literature noise.
+
+---
+
+### 1.10 Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges
+- **Venue & Date**: **AAAI 2027 Workshop (FrontierIR)** · arXiv preprint (`2026-12`)
+- **Authors**: Peichun Hua (The Chinese University of Hong Kong, Shenzhen)
+- **Links**: [arXiv:2612.24877](https://arxiv.org/abs/2612.24877) · [PDF](https://arxiv.org/pdf/2612.24877) · [Maintained paper list](https://github.com/sarendis56/Awesome-Form-Bias-IR-RAG)
+- **Analysis**:
+  - **Setup**: Survey of **form bias**, i.e. retrievers scoring documents by how they are written or presented. It organizes the literature by manipulated signal (provenance, length, position, fluency/style, format), the pipeline stage that reacts (retriever, reranker, generator, judge), and the outcome used to claim bias.
+  - **Key Findings** (as reviewed from cited studies): neural retrievers rank LLM rewrites above human originals on nearly all of `16` datasets, and stronger retrievers show larger gaps; most of `10` embedding models across `10` languages favor early-document evidence; verbosity raises LLM selection odds by up to **`38%` per SD**; fact-altering rewrites are retrieved most often yet cut answer accuracy by **`>10` points**. Training data (positive/negative pools, evidence position) is the most consistently supported cause.
+  - **Engineering Critique**: A secondary synthesis with no new experiment. For GEO, it flags that format edits (lists, structure, statistics) are shown to move generators and judges, while format bias inside bi-encoder retrievers is still untested, so an edit must first survive first-stage retrieval. It also notes that production audits mix crawling, corpus and ranking effects and cannot isolate retriever bias.
 
 ---
 
@@ -644,7 +655,7 @@ Reading the 2023–2026 literature as a connected system exposes major caveats b
 
 ## 9. Companion Open Empirical Benchmarks (`Innflows Research`)
 
-Alongside the 64 academic papers above, **Innflows Research** maintains open `CC0-1.0` CSV datasets measuring live production behavior across commercial answer engines and B2B SaaS domains (hosted in [`innflows/awesome-geo-aeo/benchmarks`](https://github.com/innflows/awesome-geo-aeo/tree/main/benchmarks)):
+Alongside the 65 academic papers above, **Innflows Research** maintains open `CC0-1.0` CSV datasets measuring live production behavior across commercial answer engines and B2B SaaS domains (hosted in [`innflows/awesome-geo-aeo/benchmarks`](https://github.com/innflows/awesome-geo-aeo/tree/main/benchmarks)):
 
 1. **[The 2026 State of AI Crawler & Search Readiness: Live Technical Audit of 250 Top Websites Across 5 Industries](https://www.innflows.com/blog/seo/state-of-ai-crawler-search-readiness-250-website-benchmark-2026)** *(Dec 2026)* — Cross-industry audit across 250 prominent domains (`70.8%` plain non-browser HTTP `200`, `35.2%` valid `/llms.txt` vs. `8.0%` SPA HTML soft-404 shells, and `15` major publishers disallowing `GPTBot` while keeping `OAI-SearchBot` allowed). Test any single URL online via the **[Free Website AI-Readiness Checker](https://www.innflows.com/tools/ai-readiness-checker)** (no signup) or compare tooling in **[GEO Audit Tools for Technical SEO (2026): 8 Platforms Compared](https://www.innflows.com/blog/seo/best-technical-geo-ai-readiness-audit-tools-2026)**.
 2. **[How ChatGPT and Gemini Actually Search the Web: Analyzing 36,000+ Native Fan-Out Queries](https://www.innflows.com/blog/seo/how-chatgpt-and-gemini-search-the-web-36k-query-study)** *(Nov 2026)* — Quantifies provider-level query budgets (`3.68` vs. `2.32` searches/answer), the **`44.5%` vs. `0.0%` `site:` operator asymmetry** (`62.8%` targeting official brand sites), Gemini's `59.7%` `best/top/vs` roundup reliance, and incumbent pre-selection (`~70%` vs. `~39%` median).
