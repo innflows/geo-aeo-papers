@@ -1,8 +1,8 @@
 # 生成式引擎优化（GEO）与答案引擎优化（AEO）学术研究综述（2023–2026）：从静态上下文改写到全链路检索博弈
 
 > **作者**：Innflows Research（[https://www.innflows.com](https://www.innflows.com)）  
-> **文献时间窗**：2023 年 11 月 — 2026 年 12 月（覆盖 KDD、NeurIPS、ICLR、ACL、WWW、ICML、ACM CCS、IEEE FLLM、MDPI 等顶会期刊及 arXiv 共 **64 篇核心文献**）  
-> **配套逐篇解析与原文库**：[`README_CN.md`（64 篇逐篇解读与直链）](./README_CN.md) · [`papers/geo-aeo-papers-2023-2026.csv`](./papers/geo-aeo-papers-2023-2026.csv) · [`SURVEY.md` (English Survey)](./SURVEY.md)
+> **文献时间窗**：2023 年 11 月 — 2026 年 12 月（覆盖 KDD、NeurIPS、ICLR、ACL、WWW、ICML、ACM CCS、IEEE FLLM、MDPI 等顶会期刊及 arXiv 共 **65 篇核心文献**）  
+> **配套逐篇解析与原文库**：[`README_CN.md`（65 篇逐篇解读与直链）](./README_CN.md) · [`papers/geo-aeo-papers-2023-2026.csv`](./papers/geo-aeo-papers-2023-2026.csv) · [`SURVEY.md` (English Survey)](./SURVEY.md)
 
 ---
 
@@ -10,13 +10,13 @@
 
 随着 ChatGPT Search、Google AI Overviews / AI Mode、Gemini、Perplexity、Claude 及豆包、DeepSeek、通义千问等检索增强型（RAG）答案引擎成为主流信息入口，信息分发范式正从传统的“关键词检索 + 十条蓝链排序（SERP）”转向“多查询扇出召回 + 多源证据合成 + 选择性外链归因”。自 Aggarwal 等人（KDD 2024）提出 **生成式引擎优化（Generative Engine Optimization, GEO）** 以来，学术界在短短三年内涌现出数十项实证、算法与安全研究。
 
-然而，业界实践中普遍存在对早期研究的片面解读——例如将静态上下文内的 `+40%` 曝光增益误读为全网自然流量保证，或混淆“模型吸收网页内容”与“模型给出显式外链引用”。本文系统梳理 2023–2026 年最具代表性的 **64 篇学术论文**，归纳出 **三年三代研究范式跃迁**，构建 **五阶段随机可见度漏斗模型**，对账 **六大核心争议与跨论文实证共识**，横向对比 **17 个主流评测基准与 6 类优化算法家族**，并提炼出经因果实验验证的工程落地与科学测量准则。
+然而，业界实践中普遍存在对早期研究的片面解读——例如将静态上下文内的 `+40%` 曝光增益误读为全网自然流量保证，或混淆“模型吸收网页内容”与“模型给出显式外链引用”。本文系统梳理 2023–2026 年最具代表性的 **65 篇学术论文**，归纳出 **三年三代研究范式跃迁**，构建 **五阶段随机可见度漏斗模型**，对账 **六大核心争议与跨论文实证共识**，横向对比 **17 个主流评测基准与 6 类优化算法家族**，并提炼出经因果实验验证的工程落地与科学测量准则。
 
 ---
 
 ## 一、三年三代：GEO / AEO 学术研究的演进脉络（2023–2026）
 
-纵观 64 篇核心文献，GEO 研究并非线性堆叠，而是经历了两次深刻的“自我纠偏”，形成了清晰的**三代演进轨迹**：
+纵观 65 篇核心文献，GEO 研究并非线性堆叠，而是经历了两次深刻的“自我纠偏”，形成了清晰的**三代演进轨迹**：
 
 ### 1. 第一代（2023.11 – 2024）：静态上下文改写与对抗脆弱性初探
 - **代表文献**：[`GEO` (KDD 2024)](https://arxiv.org/abs/2311.09735)、[`Manipulating LLMs / STS` (Harvard 2024)](https://arxiv.org/abs/2404.07981)、[`Preference Manipulation Attacks` (ETH Zurich 2024)](https://arxiv.org/abs/2406.18382)、[`ConflictBank` (2024)](https://arxiv.org/abs/2408.12076)、[`GASLITE` (ACM CCS 2025)](https://arxiv.org/abs/2412.20953)。
@@ -30,7 +30,7 @@
   2. **转向真实线上引擎观测**：多伦多大学与 `GEO-16` 走出离线合成数据，对 ChatGPT、Perplexity、Gemini、Google AI Overviews 开展真实网页审计，首次量化了 **AI 搜索对第三方权威媒体（Earned Media）的压倒性偏爱** 以及元数据新鲜度、语义 HTML、结构化数据对真实引用的强预测力。
 
 ### 3. 第三代（2026）：手术式归因修复、结构工程、参数偏置审计与生态治理
-- **代表文献**：[`IF-GEO`](https://arxiv.org/abs/2601.13938)、[`CORE`](https://arxiv.org/abs/2602.03608)、[`SAGEO Arena` (KDD 2026)](https://arxiv.org/abs/2602.12187)、[`AgentGEO` (NeurIPS 2026)](https://arxiv.org/abs/2603.09296)、[`AgenticGEO`](https://arxiv.org/abs/2603.20213)、[`SEO-Bench` (WWW 2026)](https://arxiv.org/abs/2603.25500)、[`GEO-SFE`](https://arxiv.org/abs/2603.29979)、[`Don't Measure Once`](https://arxiv.org/abs/2604.07585)、[`MAGEO` (ACL 2026)](https://arxiv.org/abs/2604.19516)、[`GEO-Bench Manipulation`](https://arxiv.org/abs/2605.29107)、[`ChatGPT Referral Natural Exp`](https://arxiv.org/abs/2606.04362)、[`ICML 2026 Position`](https://arxiv.org/abs/2606.12439)、[`GEO at Scale (100K+)`](https://arxiv.org/abs/2606.20065)、[`Critical Survey (45 Studies)`](https://arxiv.org/abs/2607.14035)、[`GEO-Flag`](https://arxiv.org/abs/2608.16824)、[`Beyond the Vacuum`](https://arxiv.org/abs/2608.27631)、[`VoteGEO-Bench`](https://arxiv.org/abs/2610.21330)、[`Location Audit`](https://arxiv.org/abs/2610.24081)、[`A Cue's Hidden Price`](https://arxiv.org/abs/2610.25843)、[`Toolflation`](https://arxiv.org/abs/2610.28454)、[`GEO Citation Ranker 4B`](https://arxiv.org/abs/2610.38090)、[`/llms.txt Security` (IEEE FLLM 2026)](https://arxiv.org/abs/2610.38361)、[`AIO Medical Audit`](https://arxiv.org/abs/2610.39339)、[`News Concentration`](https://arxiv.org/abs/2610.40164)、[`LIVE-GEO`](https://arxiv.org/abs/2611.01126)、[`IBIBench`](https://arxiv.org/abs/2611.04005)、[`IntentGEO`](https://arxiv.org/abs/2611.04225)、[`Auditing Brand Bias`](https://arxiv.org/abs/2611.07614)、[`GEOHunter`](https://arxiv.org/abs/2611.26564)、[`Ask Again`](https://arxiv.org/abs/2611.30819)、[`WildRegistry / DEC`](https://arxiv.org/abs/2611.33627)、[`AIO Opt-Out DiD`](https://arxiv.org/abs/2611.37645)、[`Nash-GEO`](https://arxiv.org/abs/2612.00972)、[`AI Crawler Refetch`](https://arxiv.org/abs/2612.02670)、[`AI Crawler First-Fetch`](https://arxiv.org/abs/2612.05157)、[`Query Fan-Out 外部审计`](https://arxiv.org/abs/2612.03698)、[`Car-Brand 推荐驱动`](https://arxiv.org/abs/2612.09228)、[`品牌关联“17”`](https://arxiv.org/abs/2612.11509)、[`DP-RAG`](https://arxiv.org/abs/2612.15364)。
+- **代表文献**：[`IF-GEO`](https://arxiv.org/abs/2601.13938)、[`CORE`](https://arxiv.org/abs/2602.03608)、[`SAGEO Arena` (KDD 2026)](https://arxiv.org/abs/2602.12187)、[`AgentGEO` (NeurIPS 2026)](https://arxiv.org/abs/2603.09296)、[`AgenticGEO`](https://arxiv.org/abs/2603.20213)、[`SEO-Bench` (WWW 2026)](https://arxiv.org/abs/2603.25500)、[`GEO-SFE`](https://arxiv.org/abs/2603.29979)、[`Don't Measure Once`](https://arxiv.org/abs/2604.07585)、[`MAGEO` (ACL 2026)](https://arxiv.org/abs/2604.19516)、[`GEO-Bench Manipulation`](https://arxiv.org/abs/2605.29107)、[`ChatGPT Referral Natural Exp`](https://arxiv.org/abs/2606.04362)、[`ICML 2026 Position`](https://arxiv.org/abs/2606.12439)、[`GEO at Scale (100K+)`](https://arxiv.org/abs/2606.20065)、[`Critical Survey (45 Studies)`](https://arxiv.org/abs/2607.14035)、[`GEO-Flag`](https://arxiv.org/abs/2608.16824)、[`Beyond the Vacuum`](https://arxiv.org/abs/2608.27631)、[`VoteGEO-Bench`](https://arxiv.org/abs/2610.21330)、[`Location Audit`](https://arxiv.org/abs/2610.24081)、[`A Cue's Hidden Price`](https://arxiv.org/abs/2610.25843)、[`Toolflation`](https://arxiv.org/abs/2610.28454)、[`GEO Citation Ranker 4B`](https://arxiv.org/abs/2610.38090)、[`/llms.txt Security` (IEEE FLLM 2026)](https://arxiv.org/abs/2610.38361)、[`AIO Medical Audit`](https://arxiv.org/abs/2610.39339)、[`News Concentration`](https://arxiv.org/abs/2610.40164)、[`LIVE-GEO`](https://arxiv.org/abs/2611.01126)、[`IBIBench`](https://arxiv.org/abs/2611.04005)、[`IntentGEO`](https://arxiv.org/abs/2611.04225)、[`Auditing Brand Bias`](https://arxiv.org/abs/2611.07614)、[`GEOHunter`](https://arxiv.org/abs/2611.26564)、[`Ask Again`](https://arxiv.org/abs/2611.30819)、[`WildRegistry / DEC`](https://arxiv.org/abs/2611.33627)、[`AIO Opt-Out DiD`](https://arxiv.org/abs/2611.37645)、[`Nash-GEO`](https://arxiv.org/abs/2612.00972)、[`AI Crawler Refetch`](https://arxiv.org/abs/2612.02670)、[`AI Crawler First-Fetch`](https://arxiv.org/abs/2612.05157)、[`Query Fan-Out 外部审计`](https://arxiv.org/abs/2612.03698)、[`Car-Brand 推荐驱动`](https://arxiv.org/abs/2612.09228)、[`品牌关联“17”`](https://arxiv.org/abs/2612.11509)、[`DP-RAG`](https://arxiv.org/abs/2612.15364)、[`Form Bias 综述`](https://arxiv.org/abs/2612.24877)。
 - **核心突破**：
   - **精细化干预**：从“通篇重写 25%”转向“诊断引用失败病灶后精准微调 `5%`”（`AgentGEO`）及“不改语义纯靠三层 HTML 结构提升 `+17.3%` 引用”（`GEO-SFE`、`FeatGEO`）；
   - **因果、爬虫时效与偏差量化**：用服务端日志同域对照组剥离出 `1.82×` 真实引流净增效（`2606.04362`），测出头部品牌 `1.4×–2.8×` 参数化记忆壁垒（`2611.07614`）、地域通道分化（`2610.24081`）以及 AI 爬虫相对于 Googlebot 的多周新页发现缺口（`28%–47%` vs. `80%–97%`，`2612.05157`）与回访滞后（OpenAI `28 天` / Perplexity `>90 天` vs. Googlebot `13 天`，`2612.02670`）；
@@ -62,7 +62,7 @@ flowchart LR
 
 ## 三、六大核心争议与跨论文实证共识对账
 
-将 64 篇论文交叉比对，可以清晰终结当前行业内最常见的六大争论：
+将 65 篇论文交叉比对，可以清晰终结当前行业内最常见的六大争论：
 
 ### 争论 1：传统 SEO 已经过时了吗？直接按 LLM 喜好重写全文就行？
 - **学术界结论：明确否定。**
@@ -167,4 +167,4 @@ flowchart LR
 
 ---
 
-*欲查阅全部 64 篇论文的逐篇作者、发表会议、原文/PDF 链接与单篇详细拆解，请继续阅读 👉 [**《GEO & AEO 64 篇论文逐篇深度解读目录》（`README_CN.md`）**](./README_CN.md)。*
+*欲查阅全部 65 篇论文的逐篇作者、发表会议、原文/PDF 链接与单篇详细拆解，请继续阅读 👉 [**《GEO & AEO 65 篇论文逐篇深度解读目录》（`README_CN.md`）**](./README_CN.md)。*

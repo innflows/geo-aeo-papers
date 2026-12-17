@@ -7,18 +7,18 @@
 </p>
 
 <p align="center">
-  <a href="./README.md">English Edition</a> · <strong>简体中文（逐篇解读）</strong> · <a href="./SURVEY_CN.md"><strong>📚 64 篇论文体系化综述（必读）</strong></a> · <a href="./SURVEY.md">English Survey</a> · <a href="./papers/geo-aeo-papers-2023-2026.csv">CSV 文献总表 (64篇)</a> · <a href="./papers/references.bib">BibTeX</a> · <a href="https://github.com/innflows/awesome-geo-aeo">Awesome GEO &amp; AEO 主仓</a>
+  <a href="./README.md">English Edition</a> · <strong>简体中文（逐篇解读）</strong> · <a href="./SURVEY_CN.md"><strong>📚 65 篇论文体系化综述（必读）</strong></a> · <a href="./SURVEY.md">English Survey</a> · <a href="./papers/geo-aeo-papers-2023-2026.csv">CSV 文献总表 (64篇)</a> · <a href="./papers/references.bib">BibTeX</a> · <a href="https://github.com/innflows/awesome-geo-aeo">Awesome GEO &amp; AEO 主仓</a>
 </p>
 
-> 本仓库系统整理并深度拆解 **2023–2026 年全球关于生成式引擎优化（GEO）、答案引擎优化（AEO）与对话式搜索优化（C-SEO）的 64 篇代表性学术论文**（覆盖 **KDD 2024、ACM CCS 2025、NeurIPS 2025、ICLR 2026、WWW 2026、ACL 2026、ICML 2026、KDD 2026、NeurIPS 2026、MDPI Data 2026、MDPI BDCC 2026** 等顶会期刊论文及最新预印本），并配套撰写独立长篇 [**《GEO & AEO 学术研究综述（2023–2026）：从静态上下文改写到全链路检索博弈》**](./SURVEY_CN.md)。每篇均附 **官方原文地址、PDF 直链、核心定量数据与工程批判解读**，同时内置 **每周自动追踪 arXiv / OpenAlex 新论文雷达脚本与工作流**。
+> 本仓库系统整理并深度拆解 **2023–2026 年全球关于生成式引擎优化（GEO）、答案引擎优化（AEO）与对话式搜索优化（C-SEO）的 65 篇代表性学术论文**（覆盖 **KDD 2024、ACM CCS 2025、NeurIPS 2025、ICLR 2026、WWW 2026、ACL 2026、ICML 2026、KDD 2026、NeurIPS 2026、MDPI Data 2026、MDPI BDCC 2026** 等顶会期刊论文及最新预印本），并配套撰写独立长篇 [**《GEO & AEO 学术研究综述（2023–2026）：从静态上下文改写到全链路检索博弈》**](./SURVEY_CN.md)。每篇均附 **官方原文地址、PDF 直链、核心定量数据与工程批判解读**，同时内置 **每周自动追踪 arXiv / OpenAlex 新论文雷达脚本与工作流**。
 
 ---
 
 ## 目录
 
-1. [全景导读：读完 64 篇论文才能看清的 7 条反常识定论](#一全景导读读完-60-篇论文才能看清的-7-条反常识定论)
+1. [全景导读：读完 65 篇论文才能看清的 7 条反常识定论](#一全景导读读完-60-篇论文才能看清的-7-条反常识定论)
 2. [按角色推荐阅读路线图](#二按角色推荐阅读路线图)
-3. [方向一：基础范式、全链路基准与批判性综述（9 篇）](#方向一基础范式全链路基准与批判性综述9-篇)
+3. [方向一：基础范式、全链路基准与批判性综述（10 篇）](#方向一基础范式全链路基准与批判性综述10-篇)
 4. [方向二：自动化、协同规则与多智能体（Multi-Agent）GEO 系统（9 篇）](#方向二自动化协同规则与多智能体multi-agentgeo-系统9-篇)
 5. [方向三：文档结构工程、引用失败诊断与知识冲突（8 篇）](#方向三文档结构工程引用失败诊断与知识冲突8-篇)
 6. [方向四：大规模生态实证——第三方媒体偏好、品牌马太效应、地域与归因（17 篇）](#方向四大规模生态实证第三方媒体偏好品牌马太效应地域与归因17-篇)
@@ -29,7 +29,7 @@
 
 ---
 
-## 一、全景导读：读完 64 篇论文才能看清的 7 条反常识定论
+## 一、全景导读：读完 65 篇论文才能看清的 7 条反常识定论
 
 市面上大量营销号只反复引用 2023 年普林斯顿初代论文那句“GEO 最高提升 `40%` 可见度”，却忽略了 2025–2026 年顶会研究揭示的关键前提与反转结论：
 
@@ -61,7 +61,7 @@
 
 ---
 
-## 方向一：基础范式、全链路基准与批判性综述（9 篇）
+## 方向一：基础范式、全链路基准与批判性综述（10 篇）
 
 ### 1.1 GEO: Generative Engine Optimization
 - **发表会议与时间**：**ACM KDD 2024**（2023-11 预印本 / 2024-08 正式发表）
@@ -138,6 +138,17 @@
 - **深度分析**：
   - **文献计量统计**：基于 OpenAlex 全量快照（`516` 条 GEO 记录去重合并为 `415` 篇核心文献，`1,376` 条非自引关系），首次绘制 GEO 领域的科学引用谱系。
   - **关键发现**：全网 GEO 文献中 **`64.3%` 为非同行评议灰色文献**；学术引用中 **计算机科学占 `78.2%`**（95% 区间 `71.5%–84.2%`），而 2022 年及以前的传统 SEO/对抗 IR 文献仅占 **`5.5%`**，证实学术界 GEO 本质上源自检索增强（RAG）与大模型研究而非传统 SEO。
+
+---
+
+### 1.10 Form Bias in IR and RAG：检索与 RAG 中的“形式偏好”综述
+- **发表类型与时间**：**AAAI 2027 FrontierIR 研讨会** · arXiv 预印本（2026-12）
+- **作者**：Peichun Hua（香港中文大学（深圳））
+- **原文地址**：[arXiv:2612.24877](https://arxiv.org/abs/2612.24877) · [PDF 直链](https://arxiv.org/pdf/2612.24877) · [持续维护论文清单](https://github.com/sarendis56/Awesome-Form-Bias-IR-RAG)
+- **深度分析**：
+  - **综述框架**：把“检索器按文档写法和呈现方式打分”定义为 **形式偏好（form bias）**，按被操纵信号（来源、长度、位置、流畅度/风格、格式）、作出反应的环节（检索、重排、生成、评审）和判定偏差所用的指标三条轴整理文献。
+  - **关键发现**（综述所引研究）：神经检索器在 `16` 个数据集中几乎全部把 LLM 改写稿排在人写原文之前，且越强的检索器差距越大；`10` 种语言下多数嵌入模型偏好文档开头的证据；冗长描述让 LLM 选中概率每个标准差最多提高 **`38%`**；篡改事实的改写最容易被检索到，却让答案准确率平均下降 **`10` 个点以上**。训练数据（正负样本、证据位置）是证据最一致的成因。
+  - **工程解读**：本文是二手综述，没有新实验。对 GEO 的提示：列表、结构化、加统计数据这类格式改动，已证实会影响生成器和评审模型，但在双塔检索器里还没被检验过，改动必须先过第一阶段召回。线上引擎审计同时混有抓取、语料和排序因素，无法单独证明检索器偏差。
 
 ---
 
@@ -597,7 +608,7 @@
 
 ## 九、配套开源实证基准报告（`Innflows Research`）
 
-除上述 64 篇学术界论文外，**Innflows Research** 基于线上真实检索链路开源了两份可复现宏观 CSV 基准数据集（托管于姊妹仓库 [`innflows/awesome-geo-aeo/benchmarks`](https://github.com/innflows/awesome-geo-aeo/tree/main/benchmarks)）：
+除上述 65 篇学术界论文外，**Innflows Research** 基于线上真实检索链路开源了两份可复现宏观 CSV 基准数据集（托管于姊妹仓库 [`innflows/awesome-geo-aeo/benchmarks`](https://github.com/innflows/awesome-geo-aeo/tree/main/benchmarks)）：
 
 1. **[解析 ChatGPT 与 Gemini 的 36,000+ 原生 Fan-Out 搜索查询](https://www.innflows.com/blog/seo/how-chatgpt-and-gemini-search-the-web-36k-query-study)** *(2026-11)* —— 揭示双引擎查询预算差异（均值 `3.68` vs. `2.32` 次）、**`44.5%` vs. `0.0%` 的 `site:` 定向核验极化差异**（其中 `62.8%` 指向品牌官网）、Gemini 高达 `59.7%` 的 `best/top/vs` 榜单依赖度，以及无品牌词下的预训练头部品牌先验门控（中位数 `~70%` vs. `~39%`）。
 2. **[100 家公开 B2B SaaS 官网 AI 搜索就绪度基准审计](https://www.innflows.com/blog/seo/state-of-b2b-saas-ai-search-readiness-100-website-study)** *(2026-11)* —— 分赛道抽样审计 100 家 SaaS 根域名：实测 `72%` 已部署有效 `/llms.txt`、`7%` 在 Cloudflare/Vercel WAF 层误封非 JS 检索请求（`403/429`），且高达 `76.3%` 缺失 `SoftwareApplication` 结构化声明（可通过开源工具 [`npx @innflows/ai-readiness-audit`](https://github.com/innflows/website-ai-readiness-audit) 在本地一键复现体检）。
